@@ -1,0 +1,1065 @@
+<https://w3id.org/circularfactory/TransformerCell> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<https://w3id.org/circularfactory/TransformerCell> <http://www.w3.org/2002/07/owl#versionIRI> <https://w3id.org/circularfactory/TransformerCell/0.1.0> .
+<https://w3id.org/circularfactory/TransformerCell> <http://www.w3.org/2002/07/owl#imports> <http://www.w3.org/2006/time> .
+<https://w3id.org/circularfactory/TransformerCell> <http://www.w3.org/2002/07/owl#imports> <http://www.w3.org/ns/prov-o> .
+<https://w3id.org/circularfactory/TransformerCell> <http://www.w3.org/2002/07/owl#imports> <http://www.w3.org/ns/sosa/> .
+<https://w3id.org/circularfactory/TransformerCell> <http://www.w3.org/2002/07/owl#imports> <https://w3id.org/circularfactory/Core> .
+<https://w3id.org/circularfactory/TransformerCell> <http://www.w3.org/2002/07/owl#imports> <https://w3id.org/circularfactory/PerpetualProduct> .
+<https://w3id.org/circularfactory/TransformerCell> <http://purl.org/dc/terms/created> "2026-10-19"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/circularfactory/TransformerCell> <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0002-7825-3476> .
+<https://w3id.org/circularfactory/TransformerCell> <http://purl.org/dc/terms/creator> <https://orcid.org/0009-0009-0028-0544> .
+<https://w3id.org/circularfactory/TransformerCell> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> .
+<https://w3id.org/circularfactory/TransformerCell> <http://purl.org/dc/terms/title> "The Transformer Cell Ontology of CRC 1574 subproject C01"@en .
+<https://w3id.org/circularfactory/TransformerCell> <http://purl.org/vocab/vann/preferredNamespacePrefix> "tfc" .
+<https://w3id.org/circularfactory/TransformerCell> <http://purl.org/vocab/vann/preferredNamespaceUri> <https://w3id.org/circularfactory/TransformerCell#> .
+<https://w3id.org/circularfactory/TransformerCell> <http://www.w3.org/2000/01/rdf-schema#comment> "The Transformer Cell Ontology describes the reconfigurable, robot-based transformer cell of CRC 1574 subproject C01: its stations, resources, sensors and interfaces, the features of the workpieces it processes, and the coordinate systems, poses, trajectories, measurements, tolerances and uncertainties that the cell needs for layout planning, motion planning and process execution. It extends the Circular Factory Core Ontology and the Perpetual Product Ontology and reuses SOSA, PROV-O, OWL-Time and QUDT."@en .
+<https://w3id.org/circularfactory/TransformerCell> <http://www.w3.org/2000/01/rdf-schema#label> "Transformer Cell Ontology"@en .
+<https://w3id.org/circularfactory/TransformerCell> <http://www.w3.org/2002/07/owl#priorVersion> <http://www.sfb1574.kit.edu/transformerCell/0.0.1> .
+<https://w3id.org/circularfactory/TransformerCell> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.0" .
+# 
+# 
+# #################################################################
+# #
+# #    Annotation properties
+# #
+# #################################################################
+# 
+# 
+# http://purl.org/dc/terms/created
+<http://purl.org/dc/terms/created> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/creator
+<http://purl.org/dc/terms/creator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/license
+<http://purl.org/dc/terms/license> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/title
+<http://purl.org/dc/terms/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/vocab/vann/preferredNamespacePrefix
+<http://purl.org/vocab/vann/preferredNamespacePrefix> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/vocab/vann/preferredNamespaceUri
+<http://purl.org/vocab/vann/preferredNamespaceUri> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/2004/02/skos/core#altLabel
+<http://www.w3.org/2004/02/skos/core#altLabel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Object Properties
+# #
+# #################################################################
+# 
+# 
+# https://w3id.org/circularfactory/TransformerCell#affectsOperation
+<https://w3id.org/circularfactory/TransformerCell#affectsOperation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#affectsOperation> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#ProcessAnomaly> .
+<https://w3id.org/circularfactory/TransformerCell#affectsOperation> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/Core#Operation> .
+<https://w3id.org/circularfactory/Core#Operation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#affectsOperation> <http://www.w3.org/2000/01/rdf-schema#comment> "An anomaly occurred during or prevents an operation."@en .
+<https://w3id.org/circularfactory/TransformerCell#affectsOperation> <http://www.w3.org/2000/01/rdf-schema#label> "affects operation"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#concernsWorkpieceFeature
+<https://w3id.org/circularfactory/TransformerCell#concernsWorkpieceFeature> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#concernsWorkpieceFeature> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#ProcessAnomaly> .
+<https://w3id.org/circularfactory/TransformerCell#concernsWorkpieceFeature> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#WorkpieceFeature> .
+<https://w3id.org/circularfactory/TransformerCell#concernsWorkpieceFeature> <http://www.w3.org/2000/01/rdf-schema#comment> "An anomaly concerns a feature."@en .
+<https://w3id.org/circularfactory/TransformerCell#concernsWorkpieceFeature> <http://www.w3.org/2000/01/rdf-schema#label> "concerns workpiece feature"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#constrainsCharacteristic
+<https://w3id.org/circularfactory/TransformerCell#constrainsCharacteristic> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#constrainsCharacteristic> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#Tolerance> .
+<https://w3id.org/circularfactory/TransformerCell#constrainsCharacteristic> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#ToleratedCharacteristic> .
+<https://w3id.org/circularfactory/TransformerCell#constrainsCharacteristic> <http://www.w3.org/2000/01/rdf-schema#comment> "The characteristic that a tolerance constrains. The limits of the tolerance apply to this characteristic and use the unit of the tolerance."@en .
+<https://w3id.org/circularfactory/TransformerCell#constrainsCharacteristic> <http://www.w3.org/2000/01/rdf-schema#label> "constrains characteristic"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#describesObservedProperty
+<https://w3id.org/circularfactory/TransformerCell#describesObservedProperty> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#describesObservedProperty> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#Uncertainty> .
+<https://w3id.org/circularfactory/TransformerCell#describesObservedProperty> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/ns/sosa/ObservableProperty> .
+<https://w3id.org/circularfactory/TransformerCell#describesObservedProperty> <http://www.w3.org/2000/01/rdf-schema#comment> "The observable property whose measured values the uncertainty describes, for example torque. Mean value, standard deviation and half width refer to this property and use the unit of the uncertainty."@en .
+<https://w3id.org/circularfactory/TransformerCell#describesObservedProperty> <http://www.w3.org/2000/01/rdf-schema#label> "describes observed property"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#followsMotionTrajectory
+<https://w3id.org/circularfactory/TransformerCell#followsMotionTrajectory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#followsMotionTrajectory> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid1 .
+_:genid1 <http://www.w3.org/2002/07/owl#unionOf> _:genid3 .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid2 .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/circularfactory/Core#Resource> .
+<https://w3id.org/circularfactory/Core#Resource> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/circularfactory/Core#Operation> .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#followsMotionTrajectory> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#MotionTrajectory> .
+<https://w3id.org/circularfactory/TransformerCell#followsMotionTrajectory> <http://www.w3.org/2000/01/rdf-schema#comment> "An operation or resource follows a trajectory."@en .
+<https://w3id.org/circularfactory/TransformerCell#followsMotionTrajectory> <http://www.w3.org/2000/01/rdf-schema#label> "follows motion trajectory"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasCellConfiguration
+<https://w3id.org/circularfactory/TransformerCell#hasCellConfiguration> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasCellConfiguration> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#TransformerCell> .
+<https://w3id.org/circularfactory/TransformerCell#hasCellConfiguration> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#CellConfiguration> .
+<https://w3id.org/circularfactory/TransformerCell#hasCellConfiguration> <http://www.w3.org/2000/01/rdf-schema#comment> "A transformer cell has a cell configuration."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasCellConfiguration> <http://www.w3.org/2000/01/rdf-schema#label> "has cell configuration"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasCellResource
+<https://w3id.org/circularfactory/TransformerCell#hasCellResource> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasCellResource> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid4 .
+_:genid4 <http://www.w3.org/2002/07/owl#unionOf> _:genid6 .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid5 .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/circularfactory/TransformerCell#TransformerCell> .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/circularfactory/TransformerCell#CellStation> .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#hasCellResource> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/Core#Resource> .
+<https://w3id.org/circularfactory/TransformerCell#hasCellResource> <http://www.w3.org/2000/01/rdf-schema#comment> "A cell or station has a resource."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasCellResource> <http://www.w3.org/2000/01/rdf-schema#label> "has cell resource"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasCellSensor
+<https://w3id.org/circularfactory/TransformerCell#hasCellSensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasCellSensor> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/ns/sosa/hosts> .
+<https://w3id.org/circularfactory/TransformerCell#hasCellSensor> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/Core#Resource> .
+<https://w3id.org/circularfactory/TransformerCell#hasCellSensor> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#CellSensor> .
+<https://w3id.org/circularfactory/TransformerCell#hasCellSensor> <http://www.w3.org/2000/01/rdf-schema#comment> "A resource has a sensor. The resource then acts as a sosa:Platform (asserted for industrial robots; for other resources the type is inferred from the domain of sosa:hosts or asserted where intended)."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasCellSensor> <http://www.w3.org/2000/01/rdf-schema#label> "has cell sensor"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasCoordinateSystem
+<https://w3id.org/circularfactory/TransformerCell#hasCoordinateSystem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasCoordinateSystem> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid7 .
+_:genid7 <http://www.w3.org/2002/07/owl#unionOf> _:genid13 .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid12 .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid11 .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid10 .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid9 .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid8 .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/circularfactory/TransformerCell#WorkpieceFeature> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/circularfactory/TransformerCell#StationInterface> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/circularfactory/TransformerCell#ResourceInterface> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/circularfactory/TransformerCell#CellMeasurement> .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/circularfactory/Core#Workpiece> .
+<https://w3id.org/circularfactory/Core#Workpiece> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/circularfactory/Core#Resource> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#hasCoordinateSystem> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#CoordinateSystem> .
+<https://w3id.org/circularfactory/TransformerCell#hasCoordinateSystem> <http://www.w3.org/2000/01/rdf-schema#comment> "A workpiece, resource, feature, interface or measurement has a coordinate system."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasCoordinateSystem> <http://www.w3.org/2000/01/rdf-schema#label> "has coordinate system"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasEndEffector
+<https://w3id.org/circularfactory/TransformerCell#hasEndEffector> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasEndEffector> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#IndustrialRobot> .
+<https://w3id.org/circularfactory/TransformerCell#hasEndEffector> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#EndEffector> .
+<https://w3id.org/circularfactory/TransformerCell#hasEndEffector> <http://www.w3.org/2000/01/rdf-schema#comment> "A robot carries an end effector."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasEndEffector> <http://www.w3.org/2000/01/rdf-schema#label> "has end effector"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasMeasurementUnit
+<https://w3id.org/circularfactory/TransformerCell#hasMeasurementUnit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasMeasurementUnit> <http://www.w3.org/2000/01/rdf-schema#range> <http://qudt.org/schema/qudt/Unit> .
+<https://w3id.org/circularfactory/TransformerCell#hasMeasurementUnit> <http://www.w3.org/2000/01/rdf-schema#comment> "A position, orientation, tolerance, uncertainty or sensor has a QUDT unit."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasMeasurementUnit> <http://www.w3.org/2000/01/rdf-schema#label> "has measurement unit"@en .
+<https://w3id.org/circularfactory/TransformerCell#hasMeasurementUnit> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://qudt.org/schema/qudt/unit> .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasNominalGeometry
+<https://w3id.org/circularfactory/TransformerCell#hasNominalGeometry> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasNominalGeometry> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid14 .
+_:genid14 <http://www.w3.org/2002/07/owl#unionOf> _:genid17 .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid16 .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid15 .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/circularfactory/TransformerCell#WorkpieceFeature> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/circularfactory/Core#Workpiece> .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/circularfactory/Core#EntityType> .
+<https://w3id.org/circularfactory/Core#EntityType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#hasNominalGeometry> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/PerpetualProduct#Geometry> .
+<https://w3id.org/circularfactory/PerpetualProduct#Geometry> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#hasNominalGeometry> <http://www.w3.org/2000/01/rdf-schema#comment> "A workpiece, a component or assembly type, or a feature has a nominal geometry as defined in the Perpetual Product Ontology."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasNominalGeometry> <http://www.w3.org/2000/01/rdf-schema#label> "has nominal geometry"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasOperationalStatus
+<https://w3id.org/circularfactory/TransformerCell#hasOperationalStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasOperationalStatus> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/Core#Resource> .
+<https://w3id.org/circularfactory/TransformerCell#hasOperationalStatus> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#OperationalStatus> .
+<https://w3id.org/circularfactory/TransformerCell#hasOperationalStatus> <http://www.w3.org/2000/01/rdf-schema#comment> "A resource or station has an operational status."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasOperationalStatus> <http://www.w3.org/2000/01/rdf-schema#label> "has operational status"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasOrderState
+<https://w3id.org/circularfactory/TransformerCell#hasOrderState> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasOrderState> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#Pose> .
+<https://w3id.org/circularfactory/TransformerCell#hasOrderState> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#OrderState> .
+<https://w3id.org/circularfactory/TransformerCell#hasOrderState> <http://www.w3.org/2000/01/rdf-schema#comment> "A pose of a workpiece has an order state."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasOrderState> <http://www.w3.org/2000/01/rdf-schema#label> "has order state"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasOrientation
+<https://w3id.org/circularfactory/TransformerCell#hasOrientation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasOrientation> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#Pose> .
+<https://w3id.org/circularfactory/TransformerCell#hasOrientation> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#Orientation> .
+<https://w3id.org/circularfactory/TransformerCell#hasOrientation> <http://www.w3.org/2000/01/rdf-schema#comment> "A pose has an orientation."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasOrientation> <http://www.w3.org/2000/01/rdf-schema#label> "has orientation"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasParentCoordinateSystem
+<https://w3id.org/circularfactory/TransformerCell#hasParentCoordinateSystem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasParentCoordinateSystem> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#CoordinateSystem> .
+<https://w3id.org/circularfactory/TransformerCell#hasParentCoordinateSystem> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#CoordinateSystem> .
+<https://w3id.org/circularfactory/TransformerCell#hasParentCoordinateSystem> <http://www.w3.org/2000/01/rdf-schema#comment> "A coordinate system has a parent coordinate system in the frame tree."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasParentCoordinateSystem> <http://www.w3.org/2000/01/rdf-schema#label> "has parent coordinate system"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasPlacementPose
+<https://w3id.org/circularfactory/TransformerCell#hasPlacementPose> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasPlacementPose> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#ResourcePlacement> .
+<https://w3id.org/circularfactory/TransformerCell#hasPlacementPose> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#Pose> .
+<https://w3id.org/circularfactory/TransformerCell#hasPlacementPose> <http://www.w3.org/2000/01/rdf-schema#comment> "The pose of the placed resource in the configuration. It is usually a planned pose."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasPlacementPose> <http://www.w3.org/2000/01/rdf-schema#label> "has placement pose"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasPose
+<https://w3id.org/circularfactory/TransformerCell#hasPose> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasPose> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#CoordinateSystem> .
+<https://w3id.org/circularfactory/TransformerCell#hasPose> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#Pose> .
+<https://w3id.org/circularfactory/TransformerCell#hasPose> <http://www.w3.org/2000/01/rdf-schema#comment> "A coordinate system has a pose. A coordinate system can have several poses over time."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasPose> <http://www.w3.org/2000/01/rdf-schema#label> "has pose"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasPosition
+<https://w3id.org/circularfactory/TransformerCell#hasPosition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasPosition> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#Pose> .
+<https://w3id.org/circularfactory/TransformerCell#hasPosition> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#Position> .
+<https://w3id.org/circularfactory/TransformerCell#hasPosition> <http://www.w3.org/2000/01/rdf-schema#comment> "A pose has a position."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasPosition> <http://www.w3.org/2000/01/rdf-schema#label> "has position"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasProbabilityDistributionType
+<https://w3id.org/circularfactory/TransformerCell#hasProbabilityDistributionType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasProbabilityDistributionType> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#Uncertainty> .
+<https://w3id.org/circularfactory/TransformerCell#hasProbabilityDistributionType> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#ProbabilityDistributionType> .
+<https://w3id.org/circularfactory/TransformerCell#hasProbabilityDistributionType> <http://www.w3.org/2000/01/rdf-schema#comment> "An uncertainty has a distribution type."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasProbabilityDistributionType> <http://www.w3.org/2000/01/rdf-schema#label> "has probability distribution type"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasResourceInterface
+<https://w3id.org/circularfactory/TransformerCell#hasResourceInterface> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasResourceInterface> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/Core#Resource> .
+<https://w3id.org/circularfactory/TransformerCell#hasResourceInterface> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#ResourceInterface> .
+<https://w3id.org/circularfactory/TransformerCell#hasResourceInterface> <http://www.w3.org/2000/01/rdf-schema#comment> "A resource has a resource interface."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasResourceInterface> <http://www.w3.org/2000/01/rdf-schema#label> "has resource interface"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasResourcePlacement
+<https://w3id.org/circularfactory/TransformerCell#hasResourcePlacement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasResourcePlacement> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#CellConfiguration> .
+<https://w3id.org/circularfactory/TransformerCell#hasResourcePlacement> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#ResourcePlacement> .
+<https://w3id.org/circularfactory/TransformerCell#hasResourcePlacement> <http://www.w3.org/2000/01/rdf-schema#comment> "A cell configuration places its resources by resource placements."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasResourcePlacement> <http://www.w3.org/2000/01/rdf-schema#label> "has resource placement"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasStation
+<https://w3id.org/circularfactory/TransformerCell#hasStation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasStation> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#TransformerCell> .
+<https://w3id.org/circularfactory/TransformerCell#hasStation> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#CellStation> .
+<https://w3id.org/circularfactory/TransformerCell#hasStation> <http://www.w3.org/2000/01/rdf-schema#comment> "A transformer cell has a station."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasStation> <http://www.w3.org/2000/01/rdf-schema#label> "has station"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasStationInterface
+<https://w3id.org/circularfactory/TransformerCell#hasStationInterface> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasStationInterface> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#CellStation> .
+<https://w3id.org/circularfactory/TransformerCell#hasStationInterface> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#StationInterface> .
+<https://w3id.org/circularfactory/TransformerCell#hasStationInterface> <http://www.w3.org/2000/01/rdf-schema#comment> "A station has a station interface."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasStationInterface> <http://www.w3.org/2000/01/rdf-schema#label> "has station interface"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasTargetPose
+<https://w3id.org/circularfactory/TransformerCell#hasTargetPose> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasTargetPose> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#TrajectoryWaypoint> .
+<https://w3id.org/circularfactory/TransformerCell#hasTargetPose> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#Pose> .
+<https://w3id.org/circularfactory/TransformerCell#hasTargetPose> <http://www.w3.org/2000/01/rdf-schema#comment> "A waypoint has a target pose."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasTargetPose> <http://www.w3.org/2000/01/rdf-schema#label> "has target pose"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasTolerance
+<https://w3id.org/circularfactory/TransformerCell#hasTolerance> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasTolerance> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid18 .
+_:genid18 <http://www.w3.org/2002/07/owl#unionOf> _:genid20 .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid19 .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/circularfactory/TransformerCell#WorkpieceFeature> .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/circularfactory/TransformerCell#Pose> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#hasTolerance> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#Tolerance> .
+<https://w3id.org/circularfactory/TransformerCell#hasTolerance> <http://www.w3.org/2000/01/rdf-schema#comment> "A feature or pose has a tolerance."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasTolerance> <http://www.w3.org/2000/01/rdf-schema#label> "has tolerance"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasTrajectoryWaypoint
+<https://w3id.org/circularfactory/TransformerCell#hasTrajectoryWaypoint> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasTrajectoryWaypoint> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#MotionTrajectory> .
+<https://w3id.org/circularfactory/TransformerCell#hasTrajectoryWaypoint> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#TrajectoryWaypoint> .
+<https://w3id.org/circularfactory/TransformerCell#hasTrajectoryWaypoint> <http://www.w3.org/2000/01/rdf-schema#comment> "A trajectory has a waypoint."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasTrajectoryWaypoint> <http://www.w3.org/2000/01/rdf-schema#label> "has trajectory waypoint"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasUncertainty
+<https://w3id.org/circularfactory/TransformerCell#hasUncertainty> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasUncertainty> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid21 .
+_:genid21 <http://www.w3.org/2002/07/owl#unionOf> _:genid24 .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid23 .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid22 .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/circularfactory/TransformerCell#Pose> .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/ns/sosa/Sensor> .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/ns/sosa/Result> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#hasUncertainty> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#Uncertainty> .
+<https://w3id.org/circularfactory/TransformerCell#hasUncertainty> <http://www.w3.org/2000/01/rdf-schema#comment> "A pose, sensor or result has an uncertainty."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasUncertainty> <http://www.w3.org/2000/01/rdf-schema#label> "has uncertainty"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasWorkpieceFeature
+<https://w3id.org/circularfactory/TransformerCell#hasWorkpieceFeature> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasWorkpieceFeature> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid25 .
+_:genid25 <http://www.w3.org/2002/07/owl#unionOf> _:genid27 .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid26 .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/circularfactory/Core#Workpiece> .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/circularfactory/Core#EntityType> .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#hasWorkpieceFeature> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#WorkpieceFeature> .
+<https://w3id.org/circularfactory/TransformerCell#hasWorkpieceFeature> <http://www.w3.org/2000/01/rdf-schema#comment> "A workpiece or a component or assembly type has a feature. Features of a type are nominal (as designed); features of a workpiece are actual (as measured)."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasWorkpieceFeature> <http://www.w3.org/2000/01/rdf-schema#label> "has workpiece feature"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasWorkpieceFeatureType
+<https://w3id.org/circularfactory/TransformerCell#hasWorkpieceFeatureType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasWorkpieceFeatureType> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#WorkpieceFeature> .
+<https://w3id.org/circularfactory/TransformerCell#hasWorkpieceFeatureType> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#WorkpieceFeatureType> .
+<https://w3id.org/circularfactory/TransformerCell#hasWorkpieceFeatureType> <http://www.w3.org/2000/01/rdf-schema#comment> "A feature has a feature type."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasWorkpieceFeatureType> <http://www.w3.org/2000/01/rdf-schema#label> "has workpiece feature type"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#includesMeasurement
+<https://w3id.org/circularfactory/TransformerCell#includesMeasurement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#includesMeasurement> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/Core#Operation> .
+<https://w3id.org/circularfactory/TransformerCell#includesMeasurement> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#CellMeasurement> .
+<https://w3id.org/circularfactory/TransformerCell#includesMeasurement> <http://www.w3.org/2000/01/rdf-schema#comment> "An operation includes a measurement."@en .
+<https://w3id.org/circularfactory/TransformerCell#includesMeasurement> <http://www.w3.org/2000/01/rdf-schema#label> "includes measurement"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#includesResource
+<https://w3id.org/circularfactory/TransformerCell#includesResource> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#includesResource> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#CellConfiguration> .
+<https://w3id.org/circularfactory/TransformerCell#includesResource> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/Core#Resource> .
+<https://w3id.org/circularfactory/TransformerCell#includesResource> <http://www.w3.org/2000/01/rdf-schema#comment> "A cell configuration includes a selected resource."@en .
+<https://w3id.org/circularfactory/TransformerCell#includesResource> <http://www.w3.org/2000/01/rdf-schema#label> "includes resource"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#isConfiguredForTask
+<https://w3id.org/circularfactory/TransformerCell#isConfiguredForTask> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#isConfiguredForTask> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#CellConfiguration> .
+<https://w3id.org/circularfactory/TransformerCell#isConfiguredForTask> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/Core#Task> .
+<https://w3id.org/circularfactory/Core#Task> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#isConfiguredForTask> <http://www.w3.org/2000/01/rdf-schema#comment> "A cell configuration is planned for a task."@en .
+<https://w3id.org/circularfactory/TransformerCell#isConfiguredForTask> <http://www.w3.org/2000/01/rdf-schema#label> "is configured for task"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#isExpressedInCoordinateSystem
+<https://w3id.org/circularfactory/TransformerCell#isExpressedInCoordinateSystem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#isExpressedInCoordinateSystem> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#Pose> .
+<https://w3id.org/circularfactory/TransformerCell#isExpressedInCoordinateSystem> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#CoordinateSystem> .
+<https://w3id.org/circularfactory/TransformerCell#isExpressedInCoordinateSystem> <http://www.w3.org/2000/01/rdf-schema#comment> "A pose is expressed in a reference coordinate system."@en .
+<https://w3id.org/circularfactory/TransformerCell#isExpressedInCoordinateSystem> <http://www.w3.org/2000/01/rdf-schema#label> "is expressed in coordinate system"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#isHandledByOperation
+<https://w3id.org/circularfactory/TransformerCell#isHandledByOperation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#isHandledByOperation> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#ProcessAnomaly> .
+<https://w3id.org/circularfactory/TransformerCell#isHandledByOperation> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/Core#Operation> .
+<https://w3id.org/circularfactory/TransformerCell#isHandledByOperation> <http://www.w3.org/2000/01/rdf-schema#comment> "An anomaly is handled by an operation, for example a stuck screw is milled away."@en .
+<https://w3id.org/circularfactory/TransformerCell#isHandledByOperation> <http://www.w3.org/2000/01/rdf-schema#label> "is handled by operation"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#isTrajectoryOfResource
+<https://w3id.org/circularfactory/TransformerCell#isTrajectoryOfResource> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#isTrajectoryOfResource> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#MotionTrajectory> .
+<https://w3id.org/circularfactory/TransformerCell#isTrajectoryOfResource> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/Core#Resource> .
+<https://w3id.org/circularfactory/TransformerCell#isTrajectoryOfResource> <http://www.w3.org/2000/01/rdf-schema#comment> "The resource that is moved along this trajectory. It identifies the moved resource when a station, resource or operation follows several trajectories."@en .
+<https://w3id.org/circularfactory/TransformerCell#isTrajectoryOfResource> <http://www.w3.org/2000/01/rdf-schema#label> "is trajectory of resource"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#movesResource
+<https://w3id.org/circularfactory/TransformerCell#movesResource> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#movesResource> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/Core#Resource> .
+<https://w3id.org/circularfactory/TransformerCell#movesResource> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/Core#Resource> .
+<https://w3id.org/circularfactory/TransformerCell#movesResource> <http://www.w3.org/2000/01/rdf-schema#comment> "A resource or station moves another resource, for example a robot moves an end effector."@en .
+<https://w3id.org/circularfactory/TransformerCell#movesResource> <http://www.w3.org/2000/01/rdf-schema#label> "moves resource"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#placesResource
+<https://w3id.org/circularfactory/TransformerCell#placesResource> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#placesResource> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#ResourcePlacement> .
+<https://w3id.org/circularfactory/TransformerCell#placesResource> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/Core#Resource> .
+<https://w3id.org/circularfactory/TransformerCell#placesResource> <http://www.w3.org/2000/01/rdf-schema#comment> "A resource placement concerns this resource."@en .
+<https://w3id.org/circularfactory/TransformerCell#placesResource> <http://www.w3.org/2000/01/rdf-schema#label> "places resource"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#requiresProcess
+<https://w3id.org/circularfactory/TransformerCell#requiresProcess> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#requiresProcess> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#WorkpieceFeature> .
+<https://w3id.org/circularfactory/TransformerCell#requiresProcess> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/Core#Process> .
+<https://w3id.org/circularfactory/Core#Process> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#requiresProcess> <http://www.w3.org/2000/01/rdf-schema#comment> "A feature requires a process, for example a screw head requires unscrewing."@en .
+<https://w3id.org/circularfactory/TransformerCell#requiresProcess> <http://www.w3.org/2000/01/rdf-schema#label> "requires process"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#specifiesResourcePose
+<https://w3id.org/circularfactory/TransformerCell#specifiesResourcePose> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#specifiesResourcePose> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#CellConfiguration> .
+<https://w3id.org/circularfactory/TransformerCell#specifiesResourcePose> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#Pose> .
+<https://w3id.org/circularfactory/TransformerCell#specifiesResourcePose> <http://www.w3.org/2000/01/rdf-schema#comment> "Deprecated: this property does not say which resource the pose belongs to. Use tfc:hasResourcePlacement with tfc:placesResource and tfc:hasPlacementPose instead."@en .
+<https://w3id.org/circularfactory/TransformerCell#specifiesResourcePose> <http://www.w3.org/2000/01/rdf-schema#label> "specifies resource pose"@en .
+<https://w3id.org/circularfactory/TransformerCell#specifiesResourcePose> <http://www.w3.org/2002/07/owl#deprecated> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+# 
+# https://w3id.org/circularfactory/TransformerCell#updatesWorkpieceFeature
+<https://w3id.org/circularfactory/TransformerCell#updatesWorkpieceFeature> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#updatesWorkpieceFeature> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/ns/sosa/hasFeatureOfInterest> .
+<https://w3id.org/circularfactory/TransformerCell#updatesWorkpieceFeature> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#CellMeasurement> .
+<https://w3id.org/circularfactory/TransformerCell#updatesWorkpieceFeature> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#WorkpieceFeature> .
+<https://w3id.org/circularfactory/TransformerCell#updatesWorkpieceFeature> <http://www.w3.org/2000/01/rdf-schema#comment> "A measurement updates the known state of a feature."@en .
+<https://w3id.org/circularfactory/TransformerCell#updatesWorkpieceFeature> <http://www.w3.org/2000/01/rdf-schema#label> "updates workpiece feature"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#wasGeneratedByMeasurement
+<https://w3id.org/circularfactory/TransformerCell#wasGeneratedByMeasurement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#wasGeneratedByMeasurement> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/ns/prov#wasGeneratedBy> .
+<https://w3id.org/circularfactory/TransformerCell#wasGeneratedByMeasurement> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.w3.org/ns/prov#Entity> .
+<https://w3id.org/circularfactory/TransformerCell#wasGeneratedByMeasurement> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/TransformerCell#CellMeasurement> .
+<https://w3id.org/circularfactory/TransformerCell#wasGeneratedByMeasurement> <http://www.w3.org/2000/01/rdf-schema#comment> "An entity, for example an estimated pose, was generated by a measurement."@en .
+<https://w3id.org/circularfactory/TransformerCell#wasGeneratedByMeasurement> <http://www.w3.org/2000/01/rdf-schema#label> "was generated by measurement"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#wasGeneratedByOperation
+<https://w3id.org/circularfactory/TransformerCell#wasGeneratedByOperation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/circularfactory/TransformerCell#wasGeneratedByOperation> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/ns/prov#wasGeneratedBy> .
+<https://w3id.org/circularfactory/TransformerCell#wasGeneratedByOperation> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.w3.org/ns/prov#Entity> .
+<https://w3id.org/circularfactory/TransformerCell#wasGeneratedByOperation> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/circularfactory/Core#Operation> .
+<https://w3id.org/circularfactory/TransformerCell#wasGeneratedByOperation> <http://www.w3.org/2000/01/rdf-schema#comment> "An entity, for example an operation result, a trajectory or a cell configuration, was generated by an operation."@en .
+<https://w3id.org/circularfactory/TransformerCell#wasGeneratedByOperation> <http://www.w3.org/2000/01/rdf-schema#label> "was generated by operation"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Data properties
+# #
+# #################################################################
+# 
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasFileLocation
+<https://w3id.org/circularfactory/TransformerCell#hasFileLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasFileLocation> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#anyURI> .
+<https://w3id.org/circularfactory/TransformerCell#hasFileLocation> <http://www.w3.org/2000/01/rdf-schema#comment> "A link to a file that holds the data, for example a STEP or STL geometry, a CT volume or a point cloud."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasFileLocation> <http://www.w3.org/2000/01/rdf-schema#label> "has file location"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasHalfWidth
+<https://w3id.org/circularfactory/TransformerCell#hasHalfWidth> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasHalfWidth> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#Uncertainty> .
+<https://w3id.org/circularfactory/TransformerCell#hasHalfWidth> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#double> .
+<https://w3id.org/circularfactory/TransformerCell#hasHalfWidth> <http://www.w3.org/2000/01/rdf-schema#comment> "The half width of the interval of a uniform distribution."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasHalfWidth> <http://www.w3.org/2000/01/rdf-schema#label> "has half width"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasLowerToleranceLimit
+<https://w3id.org/circularfactory/TransformerCell#hasLowerToleranceLimit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasLowerToleranceLimit> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#Tolerance> .
+<https://w3id.org/circularfactory/TransformerCell#hasLowerToleranceLimit> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#double> .
+<https://w3id.org/circularfactory/TransformerCell#hasLowerToleranceLimit> <http://www.w3.org/2000/01/rdf-schema#comment> "The lower permissible deviation from the nominal value."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasLowerToleranceLimit> <http://www.w3.org/2000/01/rdf-schema#label> "has lower tolerance limit"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasMeanValue
+<https://w3id.org/circularfactory/TransformerCell#hasMeanValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasMeanValue> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#Uncertainty> .
+<https://w3id.org/circularfactory/TransformerCell#hasMeanValue> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#double> .
+<https://w3id.org/circularfactory/TransformerCell#hasMeanValue> <http://www.w3.org/2000/01/rdf-schema#comment> "The mean of the distribution of an uncertainty."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasMeanValue> <http://www.w3.org/2000/01/rdf-schema#label> "has mean value"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasQuaternionW
+<https://w3id.org/circularfactory/TransformerCell#hasQuaternionW> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasQuaternionW> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasQuaternionW> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#QuaternionOrientation> .
+<https://w3id.org/circularfactory/TransformerCell#hasQuaternionW> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#double> .
+<https://w3id.org/circularfactory/TransformerCell#hasQuaternionW> <http://www.w3.org/2000/01/rdf-schema#comment> "The scalar part of a unit quaternion."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasQuaternionW> <http://www.w3.org/2000/01/rdf-schema#label> "has quaternion w"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasQuaternionX
+<https://w3id.org/circularfactory/TransformerCell#hasQuaternionX> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasQuaternionX> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasQuaternionX> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#QuaternionOrientation> .
+<https://w3id.org/circularfactory/TransformerCell#hasQuaternionX> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#double> .
+<https://w3id.org/circularfactory/TransformerCell#hasQuaternionX> <http://www.w3.org/2000/01/rdf-schema#comment> "The x component of a unit quaternion."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasQuaternionX> <http://www.w3.org/2000/01/rdf-schema#label> "has quaternion x"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasQuaternionY
+<https://w3id.org/circularfactory/TransformerCell#hasQuaternionY> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasQuaternionY> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasQuaternionY> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#QuaternionOrientation> .
+<https://w3id.org/circularfactory/TransformerCell#hasQuaternionY> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#double> .
+<https://w3id.org/circularfactory/TransformerCell#hasQuaternionY> <http://www.w3.org/2000/01/rdf-schema#comment> "The y component of a unit quaternion."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasQuaternionY> <http://www.w3.org/2000/01/rdf-schema#label> "has quaternion y"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasQuaternionZ
+<https://w3id.org/circularfactory/TransformerCell#hasQuaternionZ> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasQuaternionZ> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasQuaternionZ> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#QuaternionOrientation> .
+<https://w3id.org/circularfactory/TransformerCell#hasQuaternionZ> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#double> .
+<https://w3id.org/circularfactory/TransformerCell#hasQuaternionZ> <http://www.w3.org/2000/01/rdf-schema#comment> "The z component of a unit quaternion."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasQuaternionZ> <http://www.w3.org/2000/01/rdf-schema#label> "has quaternion z"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasRotationAngleX
+<https://w3id.org/circularfactory/TransformerCell#hasRotationAngleX> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasRotationAngleX> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasRotationAngleX> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#EulerAngleOrientation> .
+<https://w3id.org/circularfactory/TransformerCell#hasRotationAngleX> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#double> .
+<https://w3id.org/circularfactory/TransformerCell#hasRotationAngleX> <http://www.w3.org/2000/01/rdf-schema#comment> "The rotation angle about the x axis."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasRotationAngleX> <http://www.w3.org/2000/01/rdf-schema#label> "has rotation angle x"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasRotationAngleY
+<https://w3id.org/circularfactory/TransformerCell#hasRotationAngleY> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasRotationAngleY> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasRotationAngleY> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#EulerAngleOrientation> .
+<https://w3id.org/circularfactory/TransformerCell#hasRotationAngleY> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#double> .
+<https://w3id.org/circularfactory/TransformerCell#hasRotationAngleY> <http://www.w3.org/2000/01/rdf-schema#comment> "The rotation angle about the y axis."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasRotationAngleY> <http://www.w3.org/2000/01/rdf-schema#label> "has rotation angle y"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasRotationAngleZ
+<https://w3id.org/circularfactory/TransformerCell#hasRotationAngleZ> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasRotationAngleZ> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasRotationAngleZ> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#EulerAngleOrientation> .
+<https://w3id.org/circularfactory/TransformerCell#hasRotationAngleZ> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#double> .
+<https://w3id.org/circularfactory/TransformerCell#hasRotationAngleZ> <http://www.w3.org/2000/01/rdf-schema#comment> "The rotation angle about the z axis."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasRotationAngleZ> <http://www.w3.org/2000/01/rdf-schema#label> "has rotation angle z"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasRotationConvention
+<https://w3id.org/circularfactory/TransformerCell#hasRotationConvention> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasRotationConvention> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#EulerAngleOrientation> .
+<https://w3id.org/circularfactory/TransformerCell#hasRotationConvention> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/circularfactory/TransformerCell#hasRotationConvention> <http://www.w3.org/2000/01/rdf-schema#comment> "The axis order and type of the Euler angles, for example \"ZYX intrinsic\"."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasRotationConvention> <http://www.w3.org/2000/01/rdf-schema#label> "has rotation convention"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasSequenceIndex
+<https://w3id.org/circularfactory/TransformerCell#hasSequenceIndex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasSequenceIndex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasSequenceIndex> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#TrajectoryWaypoint> .
+<https://w3id.org/circularfactory/TransformerCell#hasSequenceIndex> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://w3id.org/circularfactory/TransformerCell#hasSequenceIndex> <http://www.w3.org/2000/01/rdf-schema#comment> "The position of a waypoint in its trajectory, starting at 0."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasSequenceIndex> <http://www.w3.org/2000/01/rdf-schema#label> "has sequence index"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasStandardDeviation
+<https://w3id.org/circularfactory/TransformerCell#hasStandardDeviation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasStandardDeviation> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#Uncertainty> .
+<https://w3id.org/circularfactory/TransformerCell#hasStandardDeviation> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#double> .
+<https://w3id.org/circularfactory/TransformerCell#hasStandardDeviation> <http://www.w3.org/2000/01/rdf-schema#comment> "The standard deviation of the distribution of an uncertainty."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasStandardDeviation> <http://www.w3.org/2000/01/rdf-schema#label> "has standard deviation"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasUpperToleranceLimit
+<https://w3id.org/circularfactory/TransformerCell#hasUpperToleranceLimit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasUpperToleranceLimit> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#Tolerance> .
+<https://w3id.org/circularfactory/TransformerCell#hasUpperToleranceLimit> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#double> .
+<https://w3id.org/circularfactory/TransformerCell#hasUpperToleranceLimit> <http://www.w3.org/2000/01/rdf-schema#comment> "The upper permissible deviation from the nominal value."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasUpperToleranceLimit> <http://www.w3.org/2000/01/rdf-schema#label> "has upper tolerance limit"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasXCoordinate
+<https://w3id.org/circularfactory/TransformerCell#hasXCoordinate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasXCoordinate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasXCoordinate> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#Position> .
+<https://w3id.org/circularfactory/TransformerCell#hasXCoordinate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#double> .
+<https://w3id.org/circularfactory/TransformerCell#hasXCoordinate> <http://www.w3.org/2000/01/rdf-schema#comment> "The x coordinate of a position."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasXCoordinate> <http://www.w3.org/2000/01/rdf-schema#label> "has x coordinate"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasYCoordinate
+<https://w3id.org/circularfactory/TransformerCell#hasYCoordinate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasYCoordinate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasYCoordinate> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#Position> .
+<https://w3id.org/circularfactory/TransformerCell#hasYCoordinate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#double> .
+<https://w3id.org/circularfactory/TransformerCell#hasYCoordinate> <http://www.w3.org/2000/01/rdf-schema#comment> "The y coordinate of a position."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasYCoordinate> <http://www.w3.org/2000/01/rdf-schema#label> "has y coordinate"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#hasZCoordinate
+<https://w3id.org/circularfactory/TransformerCell#hasZCoordinate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasZCoordinate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<https://w3id.org/circularfactory/TransformerCell#hasZCoordinate> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/circularfactory/TransformerCell#Position> .
+<https://w3id.org/circularfactory/TransformerCell#hasZCoordinate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#double> .
+<https://w3id.org/circularfactory/TransformerCell#hasZCoordinate> <http://www.w3.org/2000/01/rdf-schema#comment> "The z coordinate of a position."@en .
+<https://w3id.org/circularfactory/TransformerCell#hasZCoordinate> <http://www.w3.org/2000/01/rdf-schema#label> "has z coordinate"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Classes
+# #
+# #################################################################
+# 
+# 
+# http://qudt.org/schema/qudt/Unit
+<http://qudt.org/schema/qudt/Unit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://qudt.org/schema/qudt/Unit> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://qudt.org/schema/qudt/> .
+<http://qudt.org/schema/qudt/Unit> <http://www.w3.org/2000/01/rdf-schema#label> "Unit"@en .
+# 
+# http://xmlns.com/foaf/0.1/Person
+<http://xmlns.com/foaf/0.1/Person> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# https://w3id.org/circularfactory/Core#EntityType
+# 
+# https://w3id.org/circularfactory/Core#Location
+<https://w3id.org/circularfactory/Core#Location> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# https://w3id.org/circularfactory/Core#Operation
+# 
+# https://w3id.org/circularfactory/Core#Process
+# 
+# https://w3id.org/circularfactory/Core#Resource
+# 
+# https://w3id.org/circularfactory/Core#Task
+# 
+# https://w3id.org/circularfactory/Core#Workpiece
+# 
+# https://w3id.org/circularfactory/PerpetualProduct#Geometry
+# 
+# https://w3id.org/circularfactory/TransformerCell#CartesianCoordinateSystem
+<https://w3id.org/circularfactory/TransformerCell#CartesianCoordinateSystem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#CartesianCoordinateSystem> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/circularfactory/TransformerCell#CoordinateSystem> .
+<https://w3id.org/circularfactory/TransformerCell#CartesianCoordinateSystem> <http://www.w3.org/2000/01/rdf-schema#comment> "A right-handed, three-dimensional Cartesian coordinate system."@en .
+<https://w3id.org/circularfactory/TransformerCell#CartesianCoordinateSystem> <http://www.w3.org/2000/01/rdf-schema#label> "Cartesian coordinate system"@en .
+<https://w3id.org/circularfactory/TransformerCell#CartesianCoordinateSystem> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://data.ign.fr/def/ignf#CartesianCS> .
+# 
+# https://w3id.org/circularfactory/TransformerCell#CellConfiguration
+<https://w3id.org/circularfactory/TransformerCell#CellConfiguration> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#CellConfiguration> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/prov#Entity> .
+<https://w3id.org/circularfactory/TransformerCell#CellConfiguration> <http://www.w3.org/2000/01/rdf-schema#comment> "A layout of the transformer cell for a task: the selected resources and their poses."@en .
+<https://w3id.org/circularfactory/TransformerCell#CellConfiguration> <http://www.w3.org/2000/01/rdf-schema#label> "Cell configuration"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#CellMeasurement
+<https://w3id.org/circularfactory/TransformerCell#CellMeasurement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#CellMeasurement> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/prov#Activity> .
+<https://w3id.org/circularfactory/TransformerCell#CellMeasurement> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/sosa/Observation> .
+<https://w3id.org/circularfactory/TransformerCell#CellMeasurement> <http://www.w3.org/2000/01/rdf-schema#comment> "An observation that a sensor of the transformer cell makes on a feature, for example a CT scan or a probing of a hole."@en .
+<https://w3id.org/circularfactory/TransformerCell#CellMeasurement> <http://www.w3.org/2000/01/rdf-schema#label> "Cell measurement"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#CellSensor
+<https://w3id.org/circularfactory/TransformerCell#CellSensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#CellSensor> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/sosa/Sensor> .
+<https://w3id.org/circularfactory/TransformerCell#CellSensor> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/circularfactory/Core#Resource> .
+<https://w3id.org/circularfactory/TransformerCell#CellSensor> <http://www.w3.org/2000/01/rdf-schema#comment> "A sensor of the transformer cell, for example a force-torque sensor, a camera or a laser tracker."@en .
+<https://w3id.org/circularfactory/TransformerCell#CellSensor> <http://www.w3.org/2000/01/rdf-schema#label> "Cell sensor"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#CellStation
+<https://w3id.org/circularfactory/TransformerCell#CellStation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#CellStation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/circularfactory/Core#Resource> .
+<https://w3id.org/circularfactory/TransformerCell#CellStation> <http://www.w3.org/2000/01/rdf-schema#comment> "A functional unit that the transformer cell works with. A cell station groups resources and exposes station interfaces to the cell. It can belong to the cell itself or be provided by another subproject."@en .
+<https://w3id.org/circularfactory/TransformerCell#CellStation> <http://www.w3.org/2000/01/rdf-schema#label> "Cell station"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#ComputedTomographyStation
+<https://w3id.org/circularfactory/TransformerCell#ComputedTomographyStation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#ComputedTomographyStation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/circularfactory/TransformerCell#InspectionStation> .
+<https://w3id.org/circularfactory/TransformerCell#ComputedTomographyStation> <http://www.w3.org/2000/01/rdf-schema#comment> "An inspection station that scans workpieces with computed tomography."@en .
+<https://w3id.org/circularfactory/TransformerCell#ComputedTomographyStation> <http://www.w3.org/2000/01/rdf-schema#label> "Computed tomography station"@en .
+<https://w3id.org/circularfactory/TransformerCell#ComputedTomographyStation> <http://www.w3.org/2004/02/skos/core#altLabel> "CT"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#CoordinateSystem
+<https://w3id.org/circularfactory/TransformerCell#CoordinateSystem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#CoordinateSystem> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid28 .
+_:genid28 <http://www.w3.org/2002/07/owl#onClass> <https://w3id.org/circularfactory/TransformerCell#CoordinateSystem> .
+_:genid28 <http://www.w3.org/2002/07/owl#maxQualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid28 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/circularfactory/TransformerCell#hasParentCoordinateSystem> .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/circularfactory/TransformerCell#CoordinateSystem> <http://www.w3.org/2000/01/rdf-schema#comment> "A reference frame attached to a workpiece, feature, resource, interface or measurement. Coordinate systems form a tree through their parent coordinate systems."@en .
+<https://w3id.org/circularfactory/TransformerCell#CoordinateSystem> <http://www.w3.org/2000/01/rdf-schema#label> "Coordinate system"@en .
+<https://w3id.org/circularfactory/TransformerCell#CoordinateSystem> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://data.ign.fr/def/ignf#CoordinateSystem> .
+# 
+# https://w3id.org/circularfactory/TransformerCell#EndEffector
+<https://w3id.org/circularfactory/TransformerCell#EndEffector> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#EndEffector> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/circularfactory/Core#Resource> .
+<https://w3id.org/circularfactory/TransformerCell#EndEffector> <http://www.w3.org/2000/01/rdf-schema#comment> "A tool mounted on a robot flange, for example a gripper, a screwdriver or a milling spindle."@en .
+<https://w3id.org/circularfactory/TransformerCell#EndEffector> <http://www.w3.org/2000/01/rdf-schema#label> "End effector"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#EulerAngleOrientation
+<https://w3id.org/circularfactory/TransformerCell#EulerAngleOrientation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#EulerAngleOrientation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/circularfactory/TransformerCell#Orientation> .
+<https://w3id.org/circularfactory/TransformerCell#EulerAngleOrientation> <http://www.w3.org/2000/01/rdf-schema#comment> "An orientation given by three rotation angles (rx, ry, rz), an angle unit and a rotation convention, for example \"ZYX intrinsic\"."@en .
+<https://w3id.org/circularfactory/TransformerCell#EulerAngleOrientation> <http://www.w3.org/2000/01/rdf-schema#label> "Euler angle orientation"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#IndustrialRobot
+<https://w3id.org/circularfactory/TransformerCell#IndustrialRobot> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#IndustrialRobot> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/sosa/Platform> .
+<https://w3id.org/circularfactory/TransformerCell#IndustrialRobot> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/circularfactory/Core#Resource> .
+<https://w3id.org/circularfactory/TransformerCell#IndustrialRobot> <http://www.w3.org/2000/01/rdf-schema#comment> "An industrial robot of the transformer cell that carries end effectors and sensors and moves along trajectories. As a carrier of sensors it is a sosa:Platform."@en .
+<https://w3id.org/circularfactory/TransformerCell#IndustrialRobot> <http://www.w3.org/2000/01/rdf-schema#label> "Industrial robot"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#InspectionStation
+<https://w3id.org/circularfactory/TransformerCell#InspectionStation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#InspectionStation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/circularfactory/TransformerCell#CellStation> .
+<https://w3id.org/circularfactory/TransformerCell#InspectionStation> <http://www.w3.org/2000/01/rdf-schema#comment> "A cell station that inspects workpieces and provides their actual state, for example their geometry or defects."@en .
+<https://w3id.org/circularfactory/TransformerCell#InspectionStation> <http://www.w3.org/2000/01/rdf-schema#label> "Inspection station"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#MeasurementResult
+<https://w3id.org/circularfactory/TransformerCell#MeasurementResult> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#MeasurementResult> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/prov#Entity> .
+<https://w3id.org/circularfactory/TransformerCell#MeasurementResult> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/sosa/Result> .
+<https://w3id.org/circularfactory/TransformerCell#MeasurementResult> <http://www.w3.org/2000/01/rdf-schema#comment> "The result of a measurement, for example a point cloud, a CT volume or a measured value."@en .
+<https://w3id.org/circularfactory/TransformerCell#MeasurementResult> <http://www.w3.org/2000/01/rdf-schema#label> "Measurement result"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#MetalAdditiveManufacturingStation
+<https://w3id.org/circularfactory/TransformerCell#MetalAdditiveManufacturingStation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#MetalAdditiveManufacturingStation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/circularfactory/TransformerCell#SpecialMachineStation> .
+<https://w3id.org/circularfactory/TransformerCell#MetalAdditiveManufacturingStation> <http://www.w3.org/2000/01/rdf-schema#comment> "A special machine station with a metal 3D printer that adds material to workpieces."@en .
+<https://w3id.org/circularfactory/TransformerCell#MetalAdditiveManufacturingStation> <http://www.w3.org/2000/01/rdf-schema#label> "Metal additive manufacturing station"@en .
+<https://w3id.org/circularfactory/TransformerCell#MetalAdditiveManufacturingStation> <http://www.w3.org/2004/02/skos/core#altLabel> "Ponticon"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#MillingStation
+<https://w3id.org/circularfactory/TransformerCell#MillingStation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#MillingStation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/circularfactory/TransformerCell#SpecialMachineStation> .
+<https://w3id.org/circularfactory/TransformerCell#MillingStation> <http://www.w3.org/2000/01/rdf-schema#comment> "A special machine station with a milling machine that removes material from workpieces."@en .
+<https://w3id.org/circularfactory/TransformerCell#MillingStation> <http://www.w3.org/2000/01/rdf-schema#label> "Milling station"@en .
+<https://w3id.org/circularfactory/TransformerCell#MillingStation> <http://www.w3.org/2004/02/skos/core#altLabel> "DMU"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#MotionTrajectory
+<https://w3id.org/circularfactory/TransformerCell#MotionTrajectory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#MotionTrajectory> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/prov#Entity> .
+<https://w3id.org/circularfactory/TransformerCell#MotionTrajectory> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid29 .
+_:genid29 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/circularfactory/TransformerCell#TrajectoryWaypoint> .
+_:genid29 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/circularfactory/TransformerCell#hasTrajectoryWaypoint> .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/circularfactory/TransformerCell#MotionTrajectory> <http://www.w3.org/2000/01/rdf-schema#comment> "An ordered sequence of waypoints that a resource follows, for example a planned robot motion."@en .
+<https://w3id.org/circularfactory/TransformerCell#MotionTrajectory> <http://www.w3.org/2000/01/rdf-schema#label> "Motion trajectory"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#ObservedPose
+<https://w3id.org/circularfactory/TransformerCell#ObservedPose> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#ObservedPose> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/circularfactory/TransformerCell#Pose> .
+<https://w3id.org/circularfactory/TransformerCell#ObservedPose> <http://www.w3.org/2000/01/rdf-schema#comment> "A pose that was measured or estimated. It holds at an observation time (cfc:hasObservationTime) and can be linked to the measurement that generated it (tfc:wasGeneratedByMeasurement)."@en .
+<https://w3id.org/circularfactory/TransformerCell#ObservedPose> <http://www.w3.org/2000/01/rdf-schema#label> "Observed pose"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#OperationResult
+<https://w3id.org/circularfactory/TransformerCell#OperationResult> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#OperationResult> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/prov#Entity> .
+<https://w3id.org/circularfactory/TransformerCell#OperationResult> <http://www.w3.org/2000/01/rdf-schema#comment> "Data that an operation produces, for example its outcome, achieved accuracy or process statistics."@en .
+<https://w3id.org/circularfactory/TransformerCell#OperationResult> <http://www.w3.org/2000/01/rdf-schema#label> "Operation result"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#OperationalStatus
+<https://w3id.org/circularfactory/TransformerCell#OperationalStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#OperationalStatus> <http://www.w3.org/2000/01/rdf-schema#comment> "The current operational status of a resource or station."@en .
+<https://w3id.org/circularfactory/TransformerCell#OperationalStatus> <http://www.w3.org/2000/01/rdf-schema#label> "Operational status"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#OrderState
+<https://w3id.org/circularfactory/TransformerCell#OrderState> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#OrderState> <http://www.w3.org/2000/01/rdf-schema#comment> "The degree to which the pose of a workpiece is known and fixed, following the order states of VDI 2860 (ordered, partially ordered, unordered)."@en .
+<https://w3id.org/circularfactory/TransformerCell#OrderState> <http://www.w3.org/2000/01/rdf-schema#label> "Order state"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#Orientation
+<https://w3id.org/circularfactory/TransformerCell#Orientation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#Orientation> <http://www.w3.org/2000/01/rdf-schema#comment> "The rotational part of a pose."@en .
+<https://w3id.org/circularfactory/TransformerCell#Orientation> <http://www.w3.org/2000/01/rdf-schema#label> "Orientation"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#PlannedPose
+<https://w3id.org/circularfactory/TransformerCell#PlannedPose> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#PlannedPose> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/circularfactory/TransformerCell#Pose> .
+<https://w3id.org/circularfactory/TransformerCell#PlannedPose> <http://www.w3.org/2000/01/rdf-schema#comment> "A desired pose, for example the target pose of a trajectory waypoint or the placement of a resource in a cell configuration. It describes an intended state, not a state at a point in time, and has no observation time."@en .
+<https://w3id.org/circularfactory/TransformerCell#PlannedPose> <http://www.w3.org/2000/01/rdf-schema#label> "Planned pose"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#Pose
+<https://w3id.org/circularfactory/TransformerCell#Pose> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#Pose> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/prov#Entity> .
+<https://w3id.org/circularfactory/TransformerCell#Pose> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/circularfactory/Core#Location> .
+<https://w3id.org/circularfactory/TransformerCell#Pose> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid30 .
+_:genid30 <http://www.w3.org/2002/07/owl#onClass> <https://w3id.org/circularfactory/TransformerCell#Orientation> .
+_:genid30 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid30 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/circularfactory/TransformerCell#hasOrientation> .
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/circularfactory/TransformerCell#Pose> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid31 .
+_:genid31 <http://www.w3.org/2002/07/owl#onClass> <https://w3id.org/circularfactory/TransformerCell#Position> .
+_:genid31 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid31 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/circularfactory/TransformerCell#hasPosition> .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/circularfactory/TransformerCell#Pose> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid32 .
+_:genid32 <http://www.w3.org/2002/07/owl#onClass> <https://w3id.org/circularfactory/TransformerCell#CoordinateSystem> .
+_:genid32 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid32 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/circularfactory/TransformerCell#isExpressedInCoordinateSystem> .
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/circularfactory/TransformerCell#Pose> <http://www.w3.org/2000/01/rdf-schema#comment> "The position and orientation of a coordinate system, expressed in a reference coordinate system. A pose is either planned (tfc:PlannedPose, a desired state without observation time) or observed (tfc:ObservedPose, a state that holds at an observation time, cfc:hasObservationTime)."@en .
+<https://w3id.org/circularfactory/TransformerCell#Pose> <http://www.w3.org/2000/01/rdf-schema#label> "Pose"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#Position
+<https://w3id.org/circularfactory/TransformerCell#Position> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#Position> <http://www.w3.org/2000/01/rdf-schema#comment> "The translational part of a pose, given by x, y and z coordinates and a length unit."@en .
+<https://w3id.org/circularfactory/TransformerCell#Position> <http://www.w3.org/2000/01/rdf-schema#label> "Position"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#ProbabilityDistributionType
+<https://w3id.org/circularfactory/TransformerCell#ProbabilityDistributionType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#ProbabilityDistributionType> <http://www.w3.org/2000/01/rdf-schema#comment> "The type of probability distribution of an uncertainty."@en .
+<https://w3id.org/circularfactory/TransformerCell#ProbabilityDistributionType> <http://www.w3.org/2000/01/rdf-schema#label> "Probability distribution type"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#ProcessAnomaly
+<https://w3id.org/circularfactory/TransformerCell#ProcessAnomaly> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#ProcessAnomaly> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/prov#Entity> .
+<https://w3id.org/circularfactory/TransformerCell#ProcessAnomaly> <http://www.w3.org/2000/01/rdf-schema#comment> "A deviation of the actual product or process state from the planned state that requires a reaction of the cell, for example a screw that cannot be loosened."@en .
+<https://w3id.org/circularfactory/TransformerCell#ProcessAnomaly> <http://www.w3.org/2000/01/rdf-schema#label> "Process anomaly"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#QuaternionOrientation
+<https://w3id.org/circularfactory/TransformerCell#QuaternionOrientation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#QuaternionOrientation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/circularfactory/TransformerCell#Orientation> .
+<https://w3id.org/circularfactory/TransformerCell#QuaternionOrientation> <http://www.w3.org/2000/01/rdf-schema#comment> "An orientation given as a unit quaternion (qw, qx, qy, qz)."@en .
+<https://w3id.org/circularfactory/TransformerCell#QuaternionOrientation> <http://www.w3.org/2000/01/rdf-schema#label> "Quaternion orientation"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#ResourceInterface
+<https://w3id.org/circularfactory/TransformerCell#ResourceInterface> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#ResourceInterface> <http://www.w3.org/2000/01/rdf-schema#comment> "A mechanical, electrical or information interface of a resource, for example a tool flange, a tool changer or a fixture. A resource interface has its own coordinate system."@en .
+<https://w3id.org/circularfactory/TransformerCell#ResourceInterface> <http://www.w3.org/2000/01/rdf-schema#label> "Resource interface"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#ResourcePlacement
+<https://w3id.org/circularfactory/TransformerCell#ResourcePlacement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#ResourcePlacement> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/prov#Entity> .
+<https://w3id.org/circularfactory/TransformerCell#ResourcePlacement> <http://www.w3.org/2000/01/rdf-schema#comment> "The assignment of a pose to one resource within one cell configuration. The same resource can have different poses in different configurations."@en .
+<https://w3id.org/circularfactory/TransformerCell#ResourcePlacement> <http://www.w3.org/2000/01/rdf-schema#label> "Resource placement"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#SpecialMachineStation
+<https://w3id.org/circularfactory/TransformerCell#SpecialMachineStation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#SpecialMachineStation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/circularfactory/TransformerCell#CellStation> .
+<https://w3id.org/circularfactory/TransformerCell#SpecialMachineStation> <http://www.w3.org/2000/01/rdf-schema#comment> "A cell station with a special-purpose machine of CRC 1574 subproject C02. The transformer cell uses special machines only where a task cannot be done by robots."@en .
+<https://w3id.org/circularfactory/TransformerCell#SpecialMachineStation> <http://www.w3.org/2000/01/rdf-schema#label> "Special machine station"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#StationInterface
+<https://w3id.org/circularfactory/TransformerCell#StationInterface> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#StationInterface> <http://www.w3.org/2000/01/rdf-schema#comment> "An interface of a station to the cell. A station interface provides the coordinate system and the status of the station."@en .
+<https://w3id.org/circularfactory/TransformerCell#StationInterface> <http://www.w3.org/2000/01/rdf-schema#label> "Station interface"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#Tolerance
+<https://w3id.org/circularfactory/TransformerCell#Tolerance> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#Tolerance> <http://www.w3.org/2000/01/rdf-schema#comment> "The permissible deviation of a feature or pose from its nominal value, given by lower and upper limits and a unit."@en .
+<https://w3id.org/circularfactory/TransformerCell#Tolerance> <http://www.w3.org/2000/01/rdf-schema#label> "Tolerance"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#ToleratedCharacteristic
+<https://w3id.org/circularfactory/TransformerCell#ToleratedCharacteristic> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#ToleratedCharacteristic> <http://www.w3.org/2000/01/rdf-schema#comment> "The characteristic of a feature or pose that a tolerance constrains, for example the position deviation."@en .
+<https://w3id.org/circularfactory/TransformerCell#ToleratedCharacteristic> <http://www.w3.org/2000/01/rdf-schema#label> "Tolerated characteristic"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#TrajectoryWaypoint
+<https://w3id.org/circularfactory/TransformerCell#TrajectoryWaypoint> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#TrajectoryWaypoint> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid33 .
+_:genid33 <http://www.w3.org/2002/07/owl#onClass> <https://w3id.org/circularfactory/TransformerCell#Pose> .
+_:genid33 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid33 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/circularfactory/TransformerCell#hasTargetPose> .
+_:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/circularfactory/TransformerCell#TrajectoryWaypoint> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid34 .
+_:genid34 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid34 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid34 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/circularfactory/TransformerCell#hasSequenceIndex> .
+_:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/circularfactory/TransformerCell#TrajectoryWaypoint> <http://www.w3.org/2000/01/rdf-schema#comment> "One element of a trajectory: a target pose and its position in the sequence."@en .
+<https://w3id.org/circularfactory/TransformerCell#TrajectoryWaypoint> <http://www.w3.org/2000/01/rdf-schema#label> "Trajectory waypoint"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#TransformerCell
+<https://w3id.org/circularfactory/TransformerCell#TransformerCell> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#TransformerCell> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/circularfactory/Core#Resource> .
+<https://w3id.org/circularfactory/TransformerCell#TransformerCell> <http://www.w3.org/2000/01/rdf-schema#comment> "A reconfigurable, robot-based production cell that adapts its tools, layout and motion plans to each remanufacturing task. The cell groups stations and resources."@en .
+<https://w3id.org/circularfactory/TransformerCell#TransformerCell> <http://www.w3.org/2000/01/rdf-schema#label> "Transformer cell"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#Uncertainty
+<https://w3id.org/circularfactory/TransformerCell#Uncertainty> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#Uncertainty> <http://www.w3.org/2000/01/rdf-schema#comment> "A statistical description of the distribution of measured values, for example of a sensor reading or an estimated pose, given by a distribution type and its parameters. It describes the measured value itself (tfc:describesObservedProperty), not the measurement error."@en .
+<https://w3id.org/circularfactory/TransformerCell#Uncertainty> <http://www.w3.org/2000/01/rdf-schema#label> "Uncertainty"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#WorkpieceFeature
+<https://w3id.org/circularfactory/TransformerCell#WorkpieceFeature> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#WorkpieceFeature> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/sosa/FeatureOfInterest> .
+<https://w3id.org/circularfactory/TransformerCell#WorkpieceFeature> <http://www.w3.org/2000/01/rdf-schema#comment> "A region of a workpiece that is relevant for handling, processing or inspection, for example a hole, a clamping surface, a screw head, a marker or a defect. A feature has its own coordinate system and can be observed by measurements."@en .
+<https://w3id.org/circularfactory/TransformerCell#WorkpieceFeature> <http://www.w3.org/2000/01/rdf-schema#label> "Workpiece feature"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#WorkpieceFeatureType
+<https://w3id.org/circularfactory/TransformerCell#WorkpieceFeatureType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/circularfactory/TransformerCell#WorkpieceFeatureType> <http://www.w3.org/2000/01/rdf-schema#comment> "A classification of features by their purpose in the transformer cell."@en .
+<https://w3id.org/circularfactory/TransformerCell#WorkpieceFeatureType> <http://www.w3.org/2000/01/rdf-schema#label> "Workpiece feature type"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Individuals
+# #
+# #################################################################
+# 
+# 
+# http://qudt.org/vocab/unit/A
+<http://qudt.org/vocab/unit/A> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://qudt.org/vocab/unit/A> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://qudt.org/schema/qudt/Unit> .
+<http://qudt.org/vocab/unit/A> <http://www.w3.org/2000/01/rdf-schema#label> "ampere"@en .
+# 
+# http://qudt.org/vocab/unit/DEG
+<http://qudt.org/vocab/unit/DEG> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://qudt.org/vocab/unit/DEG> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://qudt.org/schema/qudt/Unit> .
+<http://qudt.org/vocab/unit/DEG> <http://www.w3.org/2000/01/rdf-schema#label> "degree"@en .
+# 
+# http://qudt.org/vocab/unit/M
+<http://qudt.org/vocab/unit/M> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://qudt.org/vocab/unit/M> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://qudt.org/schema/qudt/Unit> .
+<http://qudt.org/vocab/unit/M> <http://www.w3.org/2000/01/rdf-schema#label> "metre"@en .
+# 
+# http://qudt.org/vocab/unit/MilliM
+<http://qudt.org/vocab/unit/MilliM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://qudt.org/vocab/unit/MilliM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://qudt.org/schema/qudt/Unit> .
+<http://qudt.org/vocab/unit/MilliM> <http://www.w3.org/2000/01/rdf-schema#label> "millimetre"@en .
+# 
+# http://qudt.org/vocab/unit/N
+<http://qudt.org/vocab/unit/N> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://qudt.org/vocab/unit/N> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://qudt.org/schema/qudt/Unit> .
+<http://qudt.org/vocab/unit/N> <http://www.w3.org/2000/01/rdf-schema#label> "newton"@en .
+# 
+# http://qudt.org/vocab/unit/N-M
+<http://qudt.org/vocab/unit/N-M> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://qudt.org/vocab/unit/N-M> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://qudt.org/schema/qudt/Unit> .
+<http://qudt.org/vocab/unit/N-M> <http://www.w3.org/2000/01/rdf-schema#label> "newton metre"@en .
+# 
+# http://qudt.org/vocab/unit/RAD
+<http://qudt.org/vocab/unit/RAD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://qudt.org/vocab/unit/RAD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://qudt.org/schema/qudt/Unit> .
+<http://qudt.org/vocab/unit/RAD> <http://www.w3.org/2000/01/rdf-schema#label> "radian"@en .
+# 
+# http://qudt.org/vocab/unit/SEC
+<http://qudt.org/vocab/unit/SEC> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://qudt.org/vocab/unit/SEC> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://qudt.org/schema/qudt/Unit> .
+<http://qudt.org/vocab/unit/SEC> <http://www.w3.org/2000/01/rdf-schema#label> "second"@en .
+# 
+# https://orcid.org/0000-0002-7825-3476
+<https://orcid.org/0000-0002-7825-3476> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://orcid.org/0000-0002-7825-3476> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Person> .
+<https://orcid.org/0000-0002-7825-3476> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.wbk.kit.edu/english/21_4988.php> .
+<https://orcid.org/0000-0002-7825-3476> <http://xmlns.com/foaf/0.1/name> "Jan Baumgärtner" .
+# 
+# https://orcid.org/0009-0009-0028-0544
+<https://orcid.org/0009-0009-0028-0544> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://orcid.org/0009-0009-0028-0544> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Person> .
+<https://orcid.org/0009-0009-0028-0544> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.wbk.kit.edu/english/21_5727.php> .
+<https://orcid.org/0009-0009-0028-0544> <http://xmlns.com/foaf/0.1/name> "Max Goebels" .
+# 
+# https://w3id.org/circularfactory/TransformerCell#Clamping
+<https://w3id.org/circularfactory/TransformerCell#Clamping> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/circularfactory/TransformerCell#Clamping> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/circularfactory/TransformerCell#WorkpieceFeatureType> .
+<https://w3id.org/circularfactory/TransformerCell#Clamping> <http://www.w3.org/2000/01/rdf-schema#comment> "A feature where the workpiece is clamped or fixed."@en .
+<https://w3id.org/circularfactory/TransformerCell#Clamping> <http://www.w3.org/2000/01/rdf-schema#label> "clamping"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#Completed
+<https://w3id.org/circularfactory/TransformerCell#Completed> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/circularfactory/TransformerCell#Completed> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/circularfactory/TransformerCell#OperationalStatus> .
+<https://w3id.org/circularfactory/TransformerCell#Completed> <http://www.w3.org/2000/01/rdf-schema#label> "completed"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#Defect
+<https://w3id.org/circularfactory/TransformerCell#Defect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/circularfactory/TransformerCell#Defect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/circularfactory/TransformerCell#WorkpieceFeatureType> .
+<https://w3id.org/circularfactory/TransformerCell#Defect> <http://www.w3.org/2000/01/rdf-schema#comment> "A feature that shows damage or wear."@en .
+<https://w3id.org/circularfactory/TransformerCell#Defect> <http://www.w3.org/2000/01/rdf-schema#label> "defect"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#Error
+<https://w3id.org/circularfactory/TransformerCell#Error> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/circularfactory/TransformerCell#Error> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/circularfactory/TransformerCell#OperationalStatus> .
+<https://w3id.org/circularfactory/TransformerCell#Error> <http://www.w3.org/2000/01/rdf-schema#label> "error"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#Handling
+<https://w3id.org/circularfactory/TransformerCell#Handling> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/circularfactory/TransformerCell#Handling> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/circularfactory/TransformerCell#WorkpieceFeatureType> .
+<https://w3id.org/circularfactory/TransformerCell#Handling> <http://www.w3.org/2000/01/rdf-schema#comment> "A feature where the workpiece is gripped or handled."@en .
+<https://w3id.org/circularfactory/TransformerCell#Handling> <http://www.w3.org/2000/01/rdf-schema#label> "handling"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#Idle
+<https://w3id.org/circularfactory/TransformerCell#Idle> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/circularfactory/TransformerCell#Idle> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/circularfactory/TransformerCell#OperationalStatus> .
+<https://w3id.org/circularfactory/TransformerCell#Idle> <http://www.w3.org/2000/01/rdf-schema#label> "idle"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#InProgress
+<https://w3id.org/circularfactory/TransformerCell#InProgress> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/circularfactory/TransformerCell#InProgress> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/circularfactory/TransformerCell#OperationalStatus> .
+<https://w3id.org/circularfactory/TransformerCell#InProgress> <http://www.w3.org/2000/01/rdf-schema#label> "in progress"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#Marker
+<https://w3id.org/circularfactory/TransformerCell#Marker> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/circularfactory/TransformerCell#Marker> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/circularfactory/TransformerCell#WorkpieceFeatureType> .
+<https://w3id.org/circularfactory/TransformerCell#Marker> <http://www.w3.org/2000/01/rdf-schema#comment> "A feature used to localise the workpiece."@en .
+<https://w3id.org/circularfactory/TransformerCell#Marker> <http://www.w3.org/2000/01/rdf-schema#label> "marker"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#NormalDistribution
+<https://w3id.org/circularfactory/TransformerCell#NormalDistribution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/circularfactory/TransformerCell#NormalDistribution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/circularfactory/TransformerCell#ProbabilityDistributionType> .
+<https://w3id.org/circularfactory/TransformerCell#NormalDistribution> <http://www.w3.org/2000/01/rdf-schema#label> "normal distribution"@en .
+<https://w3id.org/circularfactory/TransformerCell#NormalDistribution> <http://www.w3.org/2004/02/skos/core#altLabel> "Gaussian distribution"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#Ordered
+<https://w3id.org/circularfactory/TransformerCell#Ordered> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/circularfactory/TransformerCell#Ordered> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/circularfactory/TransformerCell#OrderState> .
+<https://w3id.org/circularfactory/TransformerCell#Ordered> <http://www.w3.org/2000/01/rdf-schema#comment> "Position and orientation of the workpiece are fully defined (VDI 2860)."@en .
+<https://w3id.org/circularfactory/TransformerCell#Ordered> <http://www.w3.org/2000/01/rdf-schema#label> "ordered"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#OrientationDeviation
+<https://w3id.org/circularfactory/TransformerCell#OrientationDeviation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/circularfactory/TransformerCell#OrientationDeviation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/circularfactory/TransformerCell#ToleratedCharacteristic> .
+<https://w3id.org/circularfactory/TransformerCell#OrientationDeviation> <http://www.w3.org/2000/01/rdf-schema#comment> "Deviation of the orientation from the nominal orientation."@en .
+<https://w3id.org/circularfactory/TransformerCell#OrientationDeviation> <http://www.w3.org/2000/01/rdf-schema#label> "orientation deviation"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#PartiallyOrdered
+<https://w3id.org/circularfactory/TransformerCell#PartiallyOrdered> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/circularfactory/TransformerCell#PartiallyOrdered> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/circularfactory/TransformerCell#OrderState> .
+<https://w3id.org/circularfactory/TransformerCell#PartiallyOrdered> <http://www.w3.org/2000/01/rdf-schema#comment> "Position and orientation of the workpiece are partly defined (VDI 2860)."@en .
+<https://w3id.org/circularfactory/TransformerCell#PartiallyOrdered> <http://www.w3.org/2000/01/rdf-schema#label> "partially ordered"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#PositionDeviation
+<https://w3id.org/circularfactory/TransformerCell#PositionDeviation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/circularfactory/TransformerCell#PositionDeviation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/circularfactory/TransformerCell#ToleratedCharacteristic> .
+<https://w3id.org/circularfactory/TransformerCell#PositionDeviation> <http://www.w3.org/2000/01/rdf-schema#comment> "Deviation of the position from the nominal position, per coordinate axis."@en .
+<https://w3id.org/circularfactory/TransformerCell#PositionDeviation> <http://www.w3.org/2000/01/rdf-schema#label> "position deviation"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#Processing
+<https://w3id.org/circularfactory/TransformerCell#Processing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/circularfactory/TransformerCell#Processing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/circularfactory/TransformerCell#WorkpieceFeatureType> .
+<https://w3id.org/circularfactory/TransformerCell#Processing> <http://www.w3.org/2000/01/rdf-schema#comment> "A feature that a process changes, for example a hole to be drilled or a screw to be loosened."@en .
+<https://w3id.org/circularfactory/TransformerCell#Processing> <http://www.w3.org/2000/01/rdf-schema#label> "processing"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#UniformDistribution
+<https://w3id.org/circularfactory/TransformerCell#UniformDistribution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/circularfactory/TransformerCell#UniformDistribution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/circularfactory/TransformerCell#ProbabilityDistributionType> .
+<https://w3id.org/circularfactory/TransformerCell#UniformDistribution> <http://www.w3.org/2000/01/rdf-schema#label> "uniform distribution"@en .
+# 
+# https://w3id.org/circularfactory/TransformerCell#Unordered
+<https://w3id.org/circularfactory/TransformerCell#Unordered> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/circularfactory/TransformerCell#Unordered> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/circularfactory/TransformerCell#OrderState> .
+<https://w3id.org/circularfactory/TransformerCell#Unordered> <http://www.w3.org/2000/01/rdf-schema#comment> "Position and orientation of the workpiece are undefined (VDI 2860)."@en .
+<https://w3id.org/circularfactory/TransformerCell#Unordered> <http://www.w3.org/2000/01/rdf-schema#label> "unordered"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    General axioms
+# #
+# #################################################################
+# 
+# 
+_:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDifferent> .
+_:genid35 <http://www.w3.org/2002/07/owl#distinctMembers> _:genid39 .
+_:genid39 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid38 .
+_:genid38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid37 .
+_:genid37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid36 .
+_:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/circularfactory/TransformerCell#InProgress> .
+_:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/circularfactory/TransformerCell#Idle> .
+_:genid37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/circularfactory/TransformerCell#Error> .
+_:genid38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid39 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/circularfactory/TransformerCell#Completed> .
+_:genid39 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+_:genid40 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDifferent> .
+_:genid40 <http://www.w3.org/2002/07/owl#distinctMembers> _:genid43 .
+_:genid43 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid42 .
+_:genid42 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid41 .
+_:genid41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/circularfactory/TransformerCell#Unordered> .
+_:genid41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid42 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/circularfactory/TransformerCell#PartiallyOrdered> .
+_:genid42 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid43 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/circularfactory/TransformerCell#Ordered> .
+_:genid43 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+# Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/

@@ -1,0 +1,1778 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://w3id.org/circularfactory/TransformerCell#"
+     xml:base="https://w3id.org/circularfactory/TransformerCell"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:foaf="http://xmlns.com/foaf/0.1/"
+     xmlns:prov="http://www.w3.org/ns/prov#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+     xmlns:vann="http://purl.org/vocab/vann/"
+     xmlns:terms="http://purl.org/dc/terms/"
+     xmlns:schema="http://schema.org/">
+    <owl:Ontology rdf:about="https://w3id.org/circularfactory/TransformerCell">
+        <owl:versionIRI rdf:resource="https://w3id.org/circularfactory/TransformerCell/0.1.0"/>
+        <owl:imports rdf:resource="http://www.w3.org/2006/time"/>
+        <owl:imports rdf:resource="http://www.w3.org/ns/prov-o"/>
+        <owl:imports rdf:resource="http://www.w3.org/ns/sosa/"/>
+        <owl:imports rdf:resource="https://w3id.org/circularfactory/Core"/>
+        <owl:imports rdf:resource="https://w3id.org/circularfactory/PerpetualProduct"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-10-19</terms:created>
+        <terms:creator rdf:resource="https://orcid.org/0000-0002-7825-3476"/>
+        <terms:creator rdf:resource="https://orcid.org/0009-0009-0028-0544"/>
+        <terms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+        <terms:title xml:lang="en">The Transformer Cell Ontology of CRC 1574 subproject C01</terms:title>
+        <vann:preferredNamespacePrefix>tfc</vann:preferredNamespacePrefix>
+        <vann:preferredNamespaceUri rdf:resource="https://w3id.org/circularfactory/TransformerCell#"/>
+        <rdfs:comment xml:lang="en">The Transformer Cell Ontology describes the reconfigurable, robot-based transformer cell of CRC 1574 subproject C01: its stations, resources, sensors and interfaces, the features of the workpieces it processes, and the coordinate systems, poses, trajectories, measurements, tolerances and uncertainties that the cell needs for layout planning, motion planning and process execution. It extends the Circular Factory Core Ontology and the Perpetual Product Ontology and reuses SOSA, PROV-O, OWL-Time and QUDT.</rdfs:comment>
+        <rdfs:label xml:lang="en">Transformer Cell Ontology</rdfs:label>
+        <owl:priorVersion rdf:resource="http://www.sfb1574.kit.edu/transformerCell/0.0.1"/>
+        <owl:versionInfo>0.1.0</owl:versionInfo>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://purl.org/dc/terms/created -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/created"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/creator -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/creator"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/license -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/title -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
+    
+
+
+    <!-- http://purl.org/vocab/vann/preferredNamespacePrefix -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/vocab/vann/preferredNamespacePrefix"/>
+    
+
+
+    <!-- http://purl.org/vocab/vann/preferredNamespaceUri -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/vocab/vann/preferredNamespaceUri"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#altLabel -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#altLabel"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#affectsOperation -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#affectsOperation">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#ProcessAnomaly"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/Core#Operation"/>
+        <rdfs:comment xml:lang="en">An anomaly occurred during or prevents an operation.</rdfs:comment>
+        <rdfs:label xml:lang="en">affects operation</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#concernsWorkpieceFeature -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#concernsWorkpieceFeature">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#ProcessAnomaly"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#WorkpieceFeature"/>
+        <rdfs:comment xml:lang="en">An anomaly concerns a feature.</rdfs:comment>
+        <rdfs:label xml:lang="en">concerns workpiece feature</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#constrainsCharacteristic -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#constrainsCharacteristic">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#Tolerance"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#ToleratedCharacteristic"/>
+        <rdfs:comment xml:lang="en">The characteristic that a tolerance constrains. The limits of the tolerance apply to this characteristic and use the unit of the tolerance.</rdfs:comment>
+        <rdfs:label xml:lang="en">constrains characteristic</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#describesObservedProperty -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#describesObservedProperty">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#Uncertainty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/ns/sosa/ObservableProperty"/>
+        <rdfs:comment xml:lang="en">The observable property whose measured values the uncertainty describes, for example torque. Mean value, standard deviation and half width refer to this property and use the unit of the uncertainty.</rdfs:comment>
+        <rdfs:label xml:lang="en">describes observed property</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#followsMotionTrajectory -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#followsMotionTrajectory">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/circularfactory/Core#Operation"/>
+                    <rdf:Description rdf:about="https://w3id.org/circularfactory/Core#Resource"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#MotionTrajectory"/>
+        <rdfs:comment xml:lang="en">An operation or resource follows a trajectory.</rdfs:comment>
+        <rdfs:label xml:lang="en">follows motion trajectory</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasCellConfiguration -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasCellConfiguration">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#TransformerCell"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#CellConfiguration"/>
+        <rdfs:comment xml:lang="en">A transformer cell has a cell configuration.</rdfs:comment>
+        <rdfs:label xml:lang="en">has cell configuration</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasCellResource -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasCellResource">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/circularfactory/TransformerCell#CellStation"/>
+                    <rdf:Description rdf:about="https://w3id.org/circularfactory/TransformerCell#TransformerCell"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/Core#Resource"/>
+        <rdfs:comment xml:lang="en">A cell or station has a resource.</rdfs:comment>
+        <rdfs:label xml:lang="en">has cell resource</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasCellSensor -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasCellSensor">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/ns/sosa/hosts"/>
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/Core#Resource"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#CellSensor"/>
+        <rdfs:comment xml:lang="en">A resource has a sensor. The resource then acts as a sosa:Platform (asserted for industrial robots; for other resources the type is inferred from the domain of sosa:hosts or asserted where intended).</rdfs:comment>
+        <rdfs:label xml:lang="en">has cell sensor</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasCoordinateSystem -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasCoordinateSystem">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/circularfactory/Core#Resource"/>
+                    <rdf:Description rdf:about="https://w3id.org/circularfactory/Core#Workpiece"/>
+                    <rdf:Description rdf:about="https://w3id.org/circularfactory/TransformerCell#CellMeasurement"/>
+                    <rdf:Description rdf:about="https://w3id.org/circularfactory/TransformerCell#ResourceInterface"/>
+                    <rdf:Description rdf:about="https://w3id.org/circularfactory/TransformerCell#StationInterface"/>
+                    <rdf:Description rdf:about="https://w3id.org/circularfactory/TransformerCell#WorkpieceFeature"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#CoordinateSystem"/>
+        <rdfs:comment xml:lang="en">A workpiece, resource, feature, interface or measurement has a coordinate system.</rdfs:comment>
+        <rdfs:label xml:lang="en">has coordinate system</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasEndEffector -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasEndEffector">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#IndustrialRobot"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#EndEffector"/>
+        <rdfs:comment xml:lang="en">A robot carries an end effector.</rdfs:comment>
+        <rdfs:label xml:lang="en">has end effector</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasMeasurementUnit -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasMeasurementUnit">
+        <rdfs:range rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+        <rdfs:comment xml:lang="en">A position, orientation, tolerance, uncertainty or sensor has a QUDT unit.</rdfs:comment>
+        <rdfs:label xml:lang="en">has measurement unit</rdfs:label>
+        <rdfs:seeAlso rdf:resource="http://qudt.org/schema/qudt/unit"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasNominalGeometry -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasNominalGeometry">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/circularfactory/Core#EntityType"/>
+                    <rdf:Description rdf:about="https://w3id.org/circularfactory/Core#Workpiece"/>
+                    <rdf:Description rdf:about="https://w3id.org/circularfactory/TransformerCell#WorkpieceFeature"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/PerpetualProduct#Geometry"/>
+        <rdfs:comment xml:lang="en">A workpiece, a component or assembly type, or a feature has a nominal geometry as defined in the Perpetual Product Ontology.</rdfs:comment>
+        <rdfs:label xml:lang="en">has nominal geometry</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasOperationalStatus -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasOperationalStatus">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/Core#Resource"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#OperationalStatus"/>
+        <rdfs:comment xml:lang="en">A resource or station has an operational status.</rdfs:comment>
+        <rdfs:label xml:lang="en">has operational status</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasOrderState -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasOrderState">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#Pose"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#OrderState"/>
+        <rdfs:comment xml:lang="en">A pose of a workpiece has an order state.</rdfs:comment>
+        <rdfs:label xml:lang="en">has order state</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasOrientation -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasOrientation">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#Pose"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#Orientation"/>
+        <rdfs:comment xml:lang="en">A pose has an orientation.</rdfs:comment>
+        <rdfs:label xml:lang="en">has orientation</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasParentCoordinateSystem -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasParentCoordinateSystem">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#CoordinateSystem"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#CoordinateSystem"/>
+        <rdfs:comment xml:lang="en">A coordinate system has a parent coordinate system in the frame tree.</rdfs:comment>
+        <rdfs:label xml:lang="en">has parent coordinate system</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasPlacementPose -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasPlacementPose">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#ResourcePlacement"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#Pose"/>
+        <rdfs:comment xml:lang="en">The pose of the placed resource in the configuration. It is usually a planned pose.</rdfs:comment>
+        <rdfs:label xml:lang="en">has placement pose</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasPose -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasPose">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#CoordinateSystem"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#Pose"/>
+        <rdfs:comment xml:lang="en">A coordinate system has a pose. A coordinate system can have several poses over time.</rdfs:comment>
+        <rdfs:label xml:lang="en">has pose</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasPosition -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasPosition">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#Pose"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#Position"/>
+        <rdfs:comment xml:lang="en">A pose has a position.</rdfs:comment>
+        <rdfs:label xml:lang="en">has position</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasProbabilityDistributionType -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasProbabilityDistributionType">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#Uncertainty"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#ProbabilityDistributionType"/>
+        <rdfs:comment xml:lang="en">An uncertainty has a distribution type.</rdfs:comment>
+        <rdfs:label xml:lang="en">has probability distribution type</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasResourceInterface -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasResourceInterface">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/Core#Resource"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#ResourceInterface"/>
+        <rdfs:comment xml:lang="en">A resource has a resource interface.</rdfs:comment>
+        <rdfs:label xml:lang="en">has resource interface</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasResourcePlacement -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasResourcePlacement">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#CellConfiguration"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#ResourcePlacement"/>
+        <rdfs:comment xml:lang="en">A cell configuration places its resources by resource placements.</rdfs:comment>
+        <rdfs:label xml:lang="en">has resource placement</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasStation -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasStation">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#TransformerCell"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#CellStation"/>
+        <rdfs:comment xml:lang="en">A transformer cell has a station.</rdfs:comment>
+        <rdfs:label xml:lang="en">has station</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasStationInterface -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasStationInterface">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#CellStation"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#StationInterface"/>
+        <rdfs:comment xml:lang="en">A station has a station interface.</rdfs:comment>
+        <rdfs:label xml:lang="en">has station interface</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasTargetPose -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasTargetPose">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#TrajectoryWaypoint"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#Pose"/>
+        <rdfs:comment xml:lang="en">A waypoint has a target pose.</rdfs:comment>
+        <rdfs:label xml:lang="en">has target pose</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasTolerance -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasTolerance">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/circularfactory/TransformerCell#Pose"/>
+                    <rdf:Description rdf:about="https://w3id.org/circularfactory/TransformerCell#WorkpieceFeature"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#Tolerance"/>
+        <rdfs:comment xml:lang="en">A feature or pose has a tolerance.</rdfs:comment>
+        <rdfs:label xml:lang="en">has tolerance</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasTrajectoryWaypoint -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasTrajectoryWaypoint">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#MotionTrajectory"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#TrajectoryWaypoint"/>
+        <rdfs:comment xml:lang="en">A trajectory has a waypoint.</rdfs:comment>
+        <rdfs:label xml:lang="en">has trajectory waypoint</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasUncertainty -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasUncertainty">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.w3.org/ns/sosa/Result"/>
+                    <rdf:Description rdf:about="http://www.w3.org/ns/sosa/Sensor"/>
+                    <rdf:Description rdf:about="https://w3id.org/circularfactory/TransformerCell#Pose"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#Uncertainty"/>
+        <rdfs:comment xml:lang="en">A pose, sensor or result has an uncertainty.</rdfs:comment>
+        <rdfs:label xml:lang="en">has uncertainty</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasWorkpieceFeature -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasWorkpieceFeature">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/circularfactory/Core#EntityType"/>
+                    <rdf:Description rdf:about="https://w3id.org/circularfactory/Core#Workpiece"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#WorkpieceFeature"/>
+        <rdfs:comment xml:lang="en">A workpiece or a component or assembly type has a feature. Features of a type are nominal (as designed); features of a workpiece are actual (as measured).</rdfs:comment>
+        <rdfs:label xml:lang="en">has workpiece feature</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasWorkpieceFeatureType -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasWorkpieceFeatureType">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#WorkpieceFeature"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#WorkpieceFeatureType"/>
+        <rdfs:comment xml:lang="en">A feature has a feature type.</rdfs:comment>
+        <rdfs:label xml:lang="en">has workpiece feature type</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#includesMeasurement -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#includesMeasurement">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/Core#Operation"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#CellMeasurement"/>
+        <rdfs:comment xml:lang="en">An operation includes a measurement.</rdfs:comment>
+        <rdfs:label xml:lang="en">includes measurement</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#includesResource -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#includesResource">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#CellConfiguration"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/Core#Resource"/>
+        <rdfs:comment xml:lang="en">A cell configuration includes a selected resource.</rdfs:comment>
+        <rdfs:label xml:lang="en">includes resource</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#isConfiguredForTask -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#isConfiguredForTask">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#CellConfiguration"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/Core#Task"/>
+        <rdfs:comment xml:lang="en">A cell configuration is planned for a task.</rdfs:comment>
+        <rdfs:label xml:lang="en">is configured for task</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#isExpressedInCoordinateSystem -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#isExpressedInCoordinateSystem">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#Pose"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#CoordinateSystem"/>
+        <rdfs:comment xml:lang="en">A pose is expressed in a reference coordinate system.</rdfs:comment>
+        <rdfs:label xml:lang="en">is expressed in coordinate system</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#isHandledByOperation -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#isHandledByOperation">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#ProcessAnomaly"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/Core#Operation"/>
+        <rdfs:comment xml:lang="en">An anomaly is handled by an operation, for example a stuck screw is milled away.</rdfs:comment>
+        <rdfs:label xml:lang="en">is handled by operation</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#isTrajectoryOfResource -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#isTrajectoryOfResource">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#MotionTrajectory"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/Core#Resource"/>
+        <rdfs:comment xml:lang="en">The resource that is moved along this trajectory. It identifies the moved resource when a station, resource or operation follows several trajectories.</rdfs:comment>
+        <rdfs:label xml:lang="en">is trajectory of resource</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#movesResource -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#movesResource">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/Core#Resource"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/Core#Resource"/>
+        <rdfs:comment xml:lang="en">A resource or station moves another resource, for example a robot moves an end effector.</rdfs:comment>
+        <rdfs:label xml:lang="en">moves resource</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#placesResource -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#placesResource">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#ResourcePlacement"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/Core#Resource"/>
+        <rdfs:comment xml:lang="en">A resource placement concerns this resource.</rdfs:comment>
+        <rdfs:label xml:lang="en">places resource</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#requiresProcess -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#requiresProcess">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#WorkpieceFeature"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/Core#Process"/>
+        <rdfs:comment xml:lang="en">A feature requires a process, for example a screw head requires unscrewing.</rdfs:comment>
+        <rdfs:label xml:lang="en">requires process</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#specifiesResourcePose -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#specifiesResourcePose">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#CellConfiguration"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#Pose"/>
+        <rdfs:comment xml:lang="en">Deprecated: this property does not say which resource the pose belongs to. Use tfc:hasResourcePlacement with tfc:placesResource and tfc:hasPlacementPose instead.</rdfs:comment>
+        <rdfs:label xml:lang="en">specifies resource pose</rdfs:label>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#updatesWorkpieceFeature -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#updatesWorkpieceFeature">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/ns/sosa/hasFeatureOfInterest"/>
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#CellMeasurement"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#WorkpieceFeature"/>
+        <rdfs:comment xml:lang="en">A measurement updates the known state of a feature.</rdfs:comment>
+        <rdfs:label xml:lang="en">updates workpiece feature</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#wasGeneratedByMeasurement -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#wasGeneratedByMeasurement">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/ns/prov#wasGeneratedBy"/>
+        <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/TransformerCell#CellMeasurement"/>
+        <rdfs:comment xml:lang="en">An entity, for example an estimated pose, was generated by a measurement.</rdfs:comment>
+        <rdfs:label xml:lang="en">was generated by measurement</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#wasGeneratedByOperation -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#wasGeneratedByOperation">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/ns/prov#wasGeneratedBy"/>
+        <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+        <rdfs:range rdf:resource="https://w3id.org/circularfactory/Core#Operation"/>
+        <rdfs:comment xml:lang="en">An entity, for example an operation result, a trajectory or a cell configuration, was generated by an operation.</rdfs:comment>
+        <rdfs:label xml:lang="en">was generated by operation</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasFileLocation -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasFileLocation">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+        <rdfs:comment xml:lang="en">A link to a file that holds the data, for example a STEP or STL geometry, a CT volume or a point cloud.</rdfs:comment>
+        <rdfs:label xml:lang="en">has file location</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasHalfWidth -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasHalfWidth">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#Uncertainty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+        <rdfs:comment xml:lang="en">The half width of the interval of a uniform distribution.</rdfs:comment>
+        <rdfs:label xml:lang="en">has half width</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasLowerToleranceLimit -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasLowerToleranceLimit">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#Tolerance"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+        <rdfs:comment xml:lang="en">The lower permissible deviation from the nominal value.</rdfs:comment>
+        <rdfs:label xml:lang="en">has lower tolerance limit</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasMeanValue -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasMeanValue">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#Uncertainty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+        <rdfs:comment xml:lang="en">The mean of the distribution of an uncertainty.</rdfs:comment>
+        <rdfs:label xml:lang="en">has mean value</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasQuaternionW -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasQuaternionW">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#QuaternionOrientation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+        <rdfs:comment xml:lang="en">The scalar part of a unit quaternion.</rdfs:comment>
+        <rdfs:label xml:lang="en">has quaternion w</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasQuaternionX -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasQuaternionX">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#QuaternionOrientation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+        <rdfs:comment xml:lang="en">The x component of a unit quaternion.</rdfs:comment>
+        <rdfs:label xml:lang="en">has quaternion x</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasQuaternionY -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasQuaternionY">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#QuaternionOrientation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+        <rdfs:comment xml:lang="en">The y component of a unit quaternion.</rdfs:comment>
+        <rdfs:label xml:lang="en">has quaternion y</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasQuaternionZ -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasQuaternionZ">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#QuaternionOrientation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+        <rdfs:comment xml:lang="en">The z component of a unit quaternion.</rdfs:comment>
+        <rdfs:label xml:lang="en">has quaternion z</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasRotationAngleX -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasRotationAngleX">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#EulerAngleOrientation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+        <rdfs:comment xml:lang="en">The rotation angle about the x axis.</rdfs:comment>
+        <rdfs:label xml:lang="en">has rotation angle x</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasRotationAngleY -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasRotationAngleY">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#EulerAngleOrientation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+        <rdfs:comment xml:lang="en">The rotation angle about the y axis.</rdfs:comment>
+        <rdfs:label xml:lang="en">has rotation angle y</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasRotationAngleZ -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasRotationAngleZ">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#EulerAngleOrientation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+        <rdfs:comment xml:lang="en">The rotation angle about the z axis.</rdfs:comment>
+        <rdfs:label xml:lang="en">has rotation angle z</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasRotationConvention -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasRotationConvention">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#EulerAngleOrientation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">The axis order and type of the Euler angles, for example &quot;ZYX intrinsic&quot;.</rdfs:comment>
+        <rdfs:label xml:lang="en">has rotation convention</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasSequenceIndex -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasSequenceIndex">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#TrajectoryWaypoint"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+        <rdfs:comment xml:lang="en">The position of a waypoint in its trajectory, starting at 0.</rdfs:comment>
+        <rdfs:label xml:lang="en">has sequence index</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasStandardDeviation -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasStandardDeviation">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#Uncertainty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+        <rdfs:comment xml:lang="en">The standard deviation of the distribution of an uncertainty.</rdfs:comment>
+        <rdfs:label xml:lang="en">has standard deviation</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasUpperToleranceLimit -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasUpperToleranceLimit">
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#Tolerance"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+        <rdfs:comment xml:lang="en">The upper permissible deviation from the nominal value.</rdfs:comment>
+        <rdfs:label xml:lang="en">has upper tolerance limit</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasXCoordinate -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasXCoordinate">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#Position"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+        <rdfs:comment xml:lang="en">The x coordinate of a position.</rdfs:comment>
+        <rdfs:label xml:lang="en">has x coordinate</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasYCoordinate -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasYCoordinate">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#Position"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+        <rdfs:comment xml:lang="en">The y coordinate of a position.</rdfs:comment>
+        <rdfs:label xml:lang="en">has y coordinate</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#hasZCoordinate -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/circularfactory/TransformerCell#hasZCoordinate">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="https://w3id.org/circularfactory/TransformerCell#Position"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+        <rdfs:comment xml:lang="en">The z coordinate of a position.</rdfs:comment>
+        <rdfs:label xml:lang="en">has z coordinate</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://qudt.org/schema/qudt/Unit -->
+
+
+    <owl:Class rdf:about="http://qudt.org/schema/qudt/Unit">
+        <rdfs:isDefinedBy rdf:resource="http://qudt.org/schema/qudt/"/>
+        <rdfs:label xml:lang="en">Unit</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://xmlns.com/foaf/0.1/Person -->
+
+
+    <owl:Class rdf:about="http://xmlns.com/foaf/0.1/Person"/>
+    
+
+
+    <!-- https://w3id.org/circularfactory/Core#EntityType -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/Core#EntityType"/>
+    
+
+
+    <!-- https://w3id.org/circularfactory/Core#Location -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/Core#Location"/>
+    
+
+
+    <!-- https://w3id.org/circularfactory/Core#Operation -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/Core#Operation"/>
+    
+
+
+    <!-- https://w3id.org/circularfactory/Core#Process -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/Core#Process"/>
+    
+
+
+    <!-- https://w3id.org/circularfactory/Core#Resource -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/Core#Resource"/>
+    
+
+
+    <!-- https://w3id.org/circularfactory/Core#Task -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/Core#Task"/>
+    
+
+
+    <!-- https://w3id.org/circularfactory/Core#Workpiece -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/Core#Workpiece"/>
+    
+
+
+    <!-- https://w3id.org/circularfactory/PerpetualProduct#Geometry -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/PerpetualProduct#Geometry"/>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#CartesianCoordinateSystem -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#CartesianCoordinateSystem">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/circularfactory/TransformerCell#CoordinateSystem"/>
+        <rdfs:comment xml:lang="en">A right-handed, three-dimensional Cartesian coordinate system.</rdfs:comment>
+        <rdfs:label xml:lang="en">Cartesian coordinate system</rdfs:label>
+        <rdfs:seeAlso rdf:resource="http://data.ign.fr/def/ignf#CartesianCS"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#CellConfiguration -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#CellConfiguration">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+        <rdfs:comment xml:lang="en">A layout of the transformer cell for a task: the selected resources and their poses.</rdfs:comment>
+        <rdfs:label xml:lang="en">Cell configuration</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#CellMeasurement -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#CellMeasurement">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/Observation"/>
+        <rdfs:comment xml:lang="en">An observation that a sensor of the transformer cell makes on a feature, for example a CT scan or a probing of a hole.</rdfs:comment>
+        <rdfs:label xml:lang="en">Cell measurement</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#CellSensor -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#CellSensor">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/Sensor"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/circularfactory/Core#Resource"/>
+        <rdfs:comment xml:lang="en">A sensor of the transformer cell, for example a force-torque sensor, a camera or a laser tracker.</rdfs:comment>
+        <rdfs:label xml:lang="en">Cell sensor</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#CellStation -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#CellStation">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/circularfactory/Core#Resource"/>
+        <rdfs:comment xml:lang="en">A functional unit that the transformer cell works with. A cell station groups resources and exposes station interfaces to the cell. It can belong to the cell itself or be provided by another subproject.</rdfs:comment>
+        <rdfs:label xml:lang="en">Cell station</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#ComputedTomographyStation -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#ComputedTomographyStation">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/circularfactory/TransformerCell#InspectionStation"/>
+        <rdfs:comment xml:lang="en">An inspection station that scans workpieces with computed tomography.</rdfs:comment>
+        <rdfs:label xml:lang="en">Computed tomography station</rdfs:label>
+        <skos:altLabel xml:lang="en">CT</skos:altLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#CoordinateSystem -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#CoordinateSystem">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/circularfactory/TransformerCell#hasParentCoordinateSystem"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="https://w3id.org/circularfactory/TransformerCell#CoordinateSystem"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">A reference frame attached to a workpiece, feature, resource, interface or measurement. Coordinate systems form a tree through their parent coordinate systems.</rdfs:comment>
+        <rdfs:label xml:lang="en">Coordinate system</rdfs:label>
+        <rdfs:seeAlso rdf:resource="http://data.ign.fr/def/ignf#CoordinateSystem"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#EndEffector -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#EndEffector">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/circularfactory/Core#Resource"/>
+        <rdfs:comment xml:lang="en">A tool mounted on a robot flange, for example a gripper, a screwdriver or a milling spindle.</rdfs:comment>
+        <rdfs:label xml:lang="en">End effector</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#EulerAngleOrientation -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#EulerAngleOrientation">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/circularfactory/TransformerCell#Orientation"/>
+        <rdfs:comment xml:lang="en">An orientation given by three rotation angles (rx, ry, rz), an angle unit and a rotation convention, for example &quot;ZYX intrinsic&quot;.</rdfs:comment>
+        <rdfs:label xml:lang="en">Euler angle orientation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#IndustrialRobot -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#IndustrialRobot">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/Platform"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/circularfactory/Core#Resource"/>
+        <rdfs:comment xml:lang="en">An industrial robot of the transformer cell that carries end effectors and sensors and moves along trajectories. As a carrier of sensors it is a sosa:Platform.</rdfs:comment>
+        <rdfs:label xml:lang="en">Industrial robot</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#InspectionStation -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#InspectionStation">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/circularfactory/TransformerCell#CellStation"/>
+        <rdfs:comment xml:lang="en">A cell station that inspects workpieces and provides their actual state, for example their geometry or defects.</rdfs:comment>
+        <rdfs:label xml:lang="en">Inspection station</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#MeasurementResult -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#MeasurementResult">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/Result"/>
+        <rdfs:comment xml:lang="en">The result of a measurement, for example a point cloud, a CT volume or a measured value.</rdfs:comment>
+        <rdfs:label xml:lang="en">Measurement result</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#MetalAdditiveManufacturingStation -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#MetalAdditiveManufacturingStation">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/circularfactory/TransformerCell#SpecialMachineStation"/>
+        <rdfs:comment xml:lang="en">A special machine station with a metal 3D printer that adds material to workpieces.</rdfs:comment>
+        <rdfs:label xml:lang="en">Metal additive manufacturing station</rdfs:label>
+        <skos:altLabel xml:lang="en">Ponticon</skos:altLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#MillingStation -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#MillingStation">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/circularfactory/TransformerCell#SpecialMachineStation"/>
+        <rdfs:comment xml:lang="en">A special machine station with a milling machine that removes material from workpieces.</rdfs:comment>
+        <rdfs:label xml:lang="en">Milling station</rdfs:label>
+        <skos:altLabel xml:lang="en">DMU</skos:altLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#MotionTrajectory -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#MotionTrajectory">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/circularfactory/TransformerCell#hasTrajectoryWaypoint"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/circularfactory/TransformerCell#TrajectoryWaypoint"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">An ordered sequence of waypoints that a resource follows, for example a planned robot motion.</rdfs:comment>
+        <rdfs:label xml:lang="en">Motion trajectory</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#ObservedPose -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#ObservedPose">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/circularfactory/TransformerCell#Pose"/>
+        <rdfs:comment xml:lang="en">A pose that was measured or estimated. It holds at an observation time (cfc:hasObservationTime) and can be linked to the measurement that generated it (tfc:wasGeneratedByMeasurement).</rdfs:comment>
+        <rdfs:label xml:lang="en">Observed pose</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#OperationResult -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#OperationResult">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+        <rdfs:comment xml:lang="en">Data that an operation produces, for example its outcome, achieved accuracy or process statistics.</rdfs:comment>
+        <rdfs:label xml:lang="en">Operation result</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#OperationalStatus -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#OperationalStatus">
+        <rdfs:comment xml:lang="en">The current operational status of a resource or station.</rdfs:comment>
+        <rdfs:label xml:lang="en">Operational status</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#OrderState -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#OrderState">
+        <rdfs:comment xml:lang="en">The degree to which the pose of a workpiece is known and fixed, following the order states of VDI 2860 (ordered, partially ordered, unordered).</rdfs:comment>
+        <rdfs:label xml:lang="en">Order state</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#Orientation -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#Orientation">
+        <rdfs:comment xml:lang="en">The rotational part of a pose.</rdfs:comment>
+        <rdfs:label xml:lang="en">Orientation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#PlannedPose -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#PlannedPose">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/circularfactory/TransformerCell#Pose"/>
+        <rdfs:comment xml:lang="en">A desired pose, for example the target pose of a trajectory waypoint or the placement of a resource in a cell configuration. It describes an intended state, not a state at a point in time, and has no observation time.</rdfs:comment>
+        <rdfs:label xml:lang="en">Planned pose</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#Pose -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#Pose">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/circularfactory/Core#Location"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/circularfactory/TransformerCell#hasOrientation"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://w3id.org/circularfactory/TransformerCell#Orientation"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/circularfactory/TransformerCell#hasPosition"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://w3id.org/circularfactory/TransformerCell#Position"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/circularfactory/TransformerCell#isExpressedInCoordinateSystem"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://w3id.org/circularfactory/TransformerCell#CoordinateSystem"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">The position and orientation of a coordinate system, expressed in a reference coordinate system. A pose is either planned (tfc:PlannedPose, a desired state without observation time) or observed (tfc:ObservedPose, a state that holds at an observation time, cfc:hasObservationTime).</rdfs:comment>
+        <rdfs:label xml:lang="en">Pose</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#Position -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#Position">
+        <rdfs:comment xml:lang="en">The translational part of a pose, given by x, y and z coordinates and a length unit.</rdfs:comment>
+        <rdfs:label xml:lang="en">Position</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#ProbabilityDistributionType -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#ProbabilityDistributionType">
+        <rdfs:comment xml:lang="en">The type of probability distribution of an uncertainty.</rdfs:comment>
+        <rdfs:label xml:lang="en">Probability distribution type</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#ProcessAnomaly -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#ProcessAnomaly">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+        <rdfs:comment xml:lang="en">A deviation of the actual product or process state from the planned state that requires a reaction of the cell, for example a screw that cannot be loosened.</rdfs:comment>
+        <rdfs:label xml:lang="en">Process anomaly</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#QuaternionOrientation -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#QuaternionOrientation">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/circularfactory/TransformerCell#Orientation"/>
+        <rdfs:comment xml:lang="en">An orientation given as a unit quaternion (qw, qx, qy, qz).</rdfs:comment>
+        <rdfs:label xml:lang="en">Quaternion orientation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#ResourceInterface -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#ResourceInterface">
+        <rdfs:comment xml:lang="en">A mechanical, electrical or information interface of a resource, for example a tool flange, a tool changer or a fixture. A resource interface has its own coordinate system.</rdfs:comment>
+        <rdfs:label xml:lang="en">Resource interface</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#ResourcePlacement -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#ResourcePlacement">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+        <rdfs:comment xml:lang="en">The assignment of a pose to one resource within one cell configuration. The same resource can have different poses in different configurations.</rdfs:comment>
+        <rdfs:label xml:lang="en">Resource placement</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#SpecialMachineStation -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#SpecialMachineStation">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/circularfactory/TransformerCell#CellStation"/>
+        <rdfs:comment xml:lang="en">A cell station with a special-purpose machine of CRC 1574 subproject C02. The transformer cell uses special machines only where a task cannot be done by robots.</rdfs:comment>
+        <rdfs:label xml:lang="en">Special machine station</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#StationInterface -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#StationInterface">
+        <rdfs:comment xml:lang="en">An interface of a station to the cell. A station interface provides the coordinate system and the status of the station.</rdfs:comment>
+        <rdfs:label xml:lang="en">Station interface</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#Tolerance -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#Tolerance">
+        <rdfs:comment xml:lang="en">The permissible deviation of a feature or pose from its nominal value, given by lower and upper limits and a unit.</rdfs:comment>
+        <rdfs:label xml:lang="en">Tolerance</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#ToleratedCharacteristic -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#ToleratedCharacteristic">
+        <rdfs:comment xml:lang="en">The characteristic of a feature or pose that a tolerance constrains, for example the position deviation.</rdfs:comment>
+        <rdfs:label xml:lang="en">Tolerated characteristic</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#TrajectoryWaypoint -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#TrajectoryWaypoint">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/circularfactory/TransformerCell#hasTargetPose"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://w3id.org/circularfactory/TransformerCell#Pose"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/circularfactory/TransformerCell#hasSequenceIndex"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">One element of a trajectory: a target pose and its position in the sequence.</rdfs:comment>
+        <rdfs:label xml:lang="en">Trajectory waypoint</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#TransformerCell -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#TransformerCell">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/circularfactory/Core#Resource"/>
+        <rdfs:comment xml:lang="en">A reconfigurable, robot-based production cell that adapts its tools, layout and motion plans to each remanufacturing task. The cell groups stations and resources.</rdfs:comment>
+        <rdfs:label xml:lang="en">Transformer cell</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#Uncertainty -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#Uncertainty">
+        <rdfs:comment xml:lang="en">A statistical description of the distribution of measured values, for example of a sensor reading or an estimated pose, given by a distribution type and its parameters. It describes the measured value itself (tfc:describesObservedProperty), not the measurement error.</rdfs:comment>
+        <rdfs:label xml:lang="en">Uncertainty</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#WorkpieceFeature -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#WorkpieceFeature">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/FeatureOfInterest"/>
+        <rdfs:comment xml:lang="en">A region of a workpiece that is relevant for handling, processing or inspection, for example a hole, a clamping surface, a screw head, a marker or a defect. A feature has its own coordinate system and can be observed by measurements.</rdfs:comment>
+        <rdfs:label xml:lang="en">Workpiece feature</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#WorkpieceFeatureType -->
+
+
+    <owl:Class rdf:about="https://w3id.org/circularfactory/TransformerCell#WorkpieceFeatureType">
+        <rdfs:comment xml:lang="en">A classification of features by their purpose in the transformer cell.</rdfs:comment>
+        <rdfs:label xml:lang="en">Workpiece feature type</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://qudt.org/vocab/unit/A -->
+
+
+    <owl:NamedIndividual rdf:about="http://qudt.org/vocab/unit/A">
+        <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+        <rdfs:label xml:lang="en">ampere</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://qudt.org/vocab/unit/DEG -->
+
+
+    <owl:NamedIndividual rdf:about="http://qudt.org/vocab/unit/DEG">
+        <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+        <rdfs:label xml:lang="en">degree</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://qudt.org/vocab/unit/M -->
+
+
+    <owl:NamedIndividual rdf:about="http://qudt.org/vocab/unit/M">
+        <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+        <rdfs:label xml:lang="en">metre</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://qudt.org/vocab/unit/MilliM -->
+
+
+    <owl:NamedIndividual rdf:about="http://qudt.org/vocab/unit/MilliM">
+        <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+        <rdfs:label xml:lang="en">millimetre</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://qudt.org/vocab/unit/N -->
+
+
+    <owl:NamedIndividual rdf:about="http://qudt.org/vocab/unit/N">
+        <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+        <rdfs:label xml:lang="en">newton</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://qudt.org/vocab/unit/N-M -->
+
+
+    <owl:NamedIndividual rdf:about="http://qudt.org/vocab/unit/N-M">
+        <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+        <rdfs:label xml:lang="en">newton metre</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://qudt.org/vocab/unit/RAD -->
+
+
+    <owl:NamedIndividual rdf:about="http://qudt.org/vocab/unit/RAD">
+        <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+        <rdfs:label xml:lang="en">radian</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://qudt.org/vocab/unit/SEC -->
+
+
+    <owl:NamedIndividual rdf:about="http://qudt.org/vocab/unit/SEC">
+        <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+        <rdfs:label xml:lang="en">second</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://orcid.org/0000-0002-7825-3476 -->
+
+
+    <owl:NamedIndividual rdf:about="https://orcid.org/0000-0002-7825-3476">
+        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <rdfs:seeAlso rdf:resource="https://www.wbk.kit.edu/english/21_4988.php"/>
+        <foaf:name>Jan Baumgärtner</foaf:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://orcid.org/0009-0009-0028-0544 -->
+
+
+    <owl:NamedIndividual rdf:about="https://orcid.org/0009-0009-0028-0544">
+        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <rdfs:seeAlso rdf:resource="https://www.wbk.kit.edu/english/21_5727.php"/>
+        <foaf:name>Max Goebels</foaf:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#Clamping -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/circularfactory/TransformerCell#Clamping">
+        <rdf:type rdf:resource="https://w3id.org/circularfactory/TransformerCell#WorkpieceFeatureType"/>
+        <rdfs:comment xml:lang="en">A feature where the workpiece is clamped or fixed.</rdfs:comment>
+        <rdfs:label xml:lang="en">clamping</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#Completed -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/circularfactory/TransformerCell#Completed">
+        <rdf:type rdf:resource="https://w3id.org/circularfactory/TransformerCell#OperationalStatus"/>
+        <rdfs:label xml:lang="en">completed</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#Defect -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/circularfactory/TransformerCell#Defect">
+        <rdf:type rdf:resource="https://w3id.org/circularfactory/TransformerCell#WorkpieceFeatureType"/>
+        <rdfs:comment xml:lang="en">A feature that shows damage or wear.</rdfs:comment>
+        <rdfs:label xml:lang="en">defect</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#Error -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/circularfactory/TransformerCell#Error">
+        <rdf:type rdf:resource="https://w3id.org/circularfactory/TransformerCell#OperationalStatus"/>
+        <rdfs:label xml:lang="en">error</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#Handling -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/circularfactory/TransformerCell#Handling">
+        <rdf:type rdf:resource="https://w3id.org/circularfactory/TransformerCell#WorkpieceFeatureType"/>
+        <rdfs:comment xml:lang="en">A feature where the workpiece is gripped or handled.</rdfs:comment>
+        <rdfs:label xml:lang="en">handling</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#Idle -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/circularfactory/TransformerCell#Idle">
+        <rdf:type rdf:resource="https://w3id.org/circularfactory/TransformerCell#OperationalStatus"/>
+        <rdfs:label xml:lang="en">idle</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#InProgress -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/circularfactory/TransformerCell#InProgress">
+        <rdf:type rdf:resource="https://w3id.org/circularfactory/TransformerCell#OperationalStatus"/>
+        <rdfs:label xml:lang="en">in progress</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#Marker -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/circularfactory/TransformerCell#Marker">
+        <rdf:type rdf:resource="https://w3id.org/circularfactory/TransformerCell#WorkpieceFeatureType"/>
+        <rdfs:comment xml:lang="en">A feature used to localise the workpiece.</rdfs:comment>
+        <rdfs:label xml:lang="en">marker</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#NormalDistribution -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/circularfactory/TransformerCell#NormalDistribution">
+        <rdf:type rdf:resource="https://w3id.org/circularfactory/TransformerCell#ProbabilityDistributionType"/>
+        <rdfs:label xml:lang="en">normal distribution</rdfs:label>
+        <skos:altLabel xml:lang="en">Gaussian distribution</skos:altLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#Ordered -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/circularfactory/TransformerCell#Ordered">
+        <rdf:type rdf:resource="https://w3id.org/circularfactory/TransformerCell#OrderState"/>
+        <rdfs:comment xml:lang="en">Position and orientation of the workpiece are fully defined (VDI 2860).</rdfs:comment>
+        <rdfs:label xml:lang="en">ordered</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#OrientationDeviation -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/circularfactory/TransformerCell#OrientationDeviation">
+        <rdf:type rdf:resource="https://w3id.org/circularfactory/TransformerCell#ToleratedCharacteristic"/>
+        <rdfs:comment xml:lang="en">Deviation of the orientation from the nominal orientation.</rdfs:comment>
+        <rdfs:label xml:lang="en">orientation deviation</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#PartiallyOrdered -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/circularfactory/TransformerCell#PartiallyOrdered">
+        <rdf:type rdf:resource="https://w3id.org/circularfactory/TransformerCell#OrderState"/>
+        <rdfs:comment xml:lang="en">Position and orientation of the workpiece are partly defined (VDI 2860).</rdfs:comment>
+        <rdfs:label xml:lang="en">partially ordered</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#PositionDeviation -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/circularfactory/TransformerCell#PositionDeviation">
+        <rdf:type rdf:resource="https://w3id.org/circularfactory/TransformerCell#ToleratedCharacteristic"/>
+        <rdfs:comment xml:lang="en">Deviation of the position from the nominal position, per coordinate axis.</rdfs:comment>
+        <rdfs:label xml:lang="en">position deviation</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#Processing -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/circularfactory/TransformerCell#Processing">
+        <rdf:type rdf:resource="https://w3id.org/circularfactory/TransformerCell#WorkpieceFeatureType"/>
+        <rdfs:comment xml:lang="en">A feature that a process changes, for example a hole to be drilled or a screw to be loosened.</rdfs:comment>
+        <rdfs:label xml:lang="en">processing</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#UniformDistribution -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/circularfactory/TransformerCell#UniformDistribution">
+        <rdf:type rdf:resource="https://w3id.org/circularfactory/TransformerCell#ProbabilityDistributionType"/>
+        <rdfs:label xml:lang="en">uniform distribution</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/circularfactory/TransformerCell#Unordered -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/circularfactory/TransformerCell#Unordered">
+        <rdf:type rdf:resource="https://w3id.org/circularfactory/TransformerCell#OrderState"/>
+        <rdfs:comment xml:lang="en">Position and orientation of the workpiece are undefined (VDI 2860).</rdfs:comment>
+        <rdfs:label xml:lang="en">unordered</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://w3id.org/circularfactory/TransformerCell#Completed"/>
+            <rdf:Description rdf:about="https://w3id.org/circularfactory/TransformerCell#Error"/>
+            <rdf:Description rdf:about="https://w3id.org/circularfactory/TransformerCell#Idle"/>
+            <rdf:Description rdf:about="https://w3id.org/circularfactory/TransformerCell#InProgress"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://w3id.org/circularfactory/TransformerCell#Ordered"/>
+            <rdf:Description rdf:about="https://w3id.org/circularfactory/TransformerCell#PartiallyOrdered"/>
+            <rdf:Description rdf:about="https://w3id.org/circularfactory/TransformerCell#Unordered"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/ -->
+
+
